@@ -1,671 +1,733 @@
 {
-  "updatedAt": "2026-12-08T19:17:32.033Z",
+  "updatedAt": "2026-12-09T04:13:20.228Z",
   "source": "live",
   "keywords": [
     {
-      "keyword": "닥터둠",
-      "traffic": "100+",
-      "blogTotal": 34143,
-      "newsTotal": 2792,
-      "recentToday": 61,
+      "keyword": "주식",
+      "traffic": "2000+",
+      "blogTotal": 16879415,
+      "newsTotal": 7713572,
+      "recentToday": 100,
       "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "어벤져스 둠스데이 닥터 둠 정체, 아이언맨과 무슨 관계일까? 로버....",
-          "link": "https://blog.naver.com/thehilaitz/224505400018",
-          "blogger": "하이라이트",
+          "title": "미국주식 250만원 넘으면 세금 얼마? 양도소득세 계산과 절세 방법",
+          "link": "https://blog.naver.com/dysaghwls/224506035125",
+          "blogger": "경제토대왕 부의 전술",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "미국주식 세금, 12월에 팔았다 다시 사면 195만 원이 0원?",
+          "link": "https://blog.naver.com/tt232321/224505523081",
+          "blogger": "깡꾸의 투자일기",
           "date": "2026-12-05"
         },
         {
-          "title": "어벤져스 둠스데이 × 베이프, 닥터 둠 얼굴을 운동화에 새겼다.",
-          "link": "https://blog.naver.com/cielo1578/224505090251",
-          "blogger": "체다의 스타트업 & 트렌드 연구",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "마블 세계관 최강의 빌런 닥터 둠은 누구일까? 탄생 배경부터 능력....",
-          "link": "https://blog.naver.com/riwen/224504964651",
-          "blogger": "루디루의 블로그",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "닥터둠 누구? 정체와 기원, 빅터 폰 둠이 가면을 쓰기까지 (어벤져스....",
-          "link": "https://blog.naver.com/drama_collector/224503088456",
-          "blogger": "나쵸와 치즈소스",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "어벤저스 둠스데이 타노스보다 강하다는 마블 닥터둠 정체와 능력 ....",
-          "link": "https://blog.naver.com/frame-han/224499031450",
-          "blogger": "한프레임",
+          "title": "주식 시장은 왜 존재하는가?",
+          "link": "https://blog.naver.com/happyallways/224505308311",
+          "blogger": "크게 잃지만 않으면, 시간은 항상 내 편이다.",
           "date": "2026-12-06"
+        },
+        {
+          "title": "2026 미국주식 양도소득세 절세방법, 250만원 공제·손익통산·12월 매....",
+          "link": "https://blog.naver.com/jay_bite/224504237596",
+          "blogger": "제이의 떠먹는 경제한입",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "주식이란? 주식 뜻과 수익 구조, 초보자가 알아야 할 기초 상식",
+          "link": "https://blog.naver.com/gjpremium/224495930021",
+          "blogger": "블로그 탐구쟁이",
+          "date": "2026-11-28"
         }
       ],
       "topNews": [
         {
-          "title": "[S포토] 닥터둠 마스크-스톰브레이커-묠니르의 단청 스킨 리미티드 에디...",
-          "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604050",
+          "title": "파켓, 3천만 불 수출의 탑 수상",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892029",
           "press": "",
-          "date": "2026-12-07"
+          "date": "2026-12-09"
         },
         {
-          "title": "[S포토] 케빈 파이기-크리스 헴스워스-크리스 에반스, '단청 스킨 닥터...",
-          "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604049",
+          "title": "비트코인 흔든 암호 공포, 보안주 미래는",
+          "link": "https://www.naeil.com/news/read/611785?ref=naver",
           "press": "",
-          "date": "2026-12-07"
+          "date": "2026-12-09"
         },
         {
-          "title": "“마블의 미래는 ‘팬덤’”…‘어벤져스5’ 혁신을 꾀하다[스경X현장]",
-          "link": "https://sports.khan.co.kr/article/202612071146003?pt=nv",
+          "title": "오뚜기 사위 김재우, 주식 12억 매수…자금 원천 '증여' 기재",
+          "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448767",
           "press": "",
-          "date": "2026-12-07"
+          "date": "2026-12-09"
         },
         {
-          "title": "[포토] 크리스 헴스워스 '브링 미 닥터둠'",
-          "link": "https://mhnse.com/news/articleView.html?idxno=1727029",
+          "title": "[핫스톡] 코오롱티슈진, 최대주주 1000억 유증 참여에 반등…16%↑",
+          "link": "https://www.newsian.co.kr/news/articleView.html?idxno=102888",
           "press": "",
-          "date": "2026-12-07"
+          "date": "2026-12-09"
         },
         {
-          "title": "[포토] 케빈 파이기, 한국적인 ‘닥터둠’",
-          "link": "https://www.mk.co.kr/article/12227640",
+          "title": "알멕, 오르비텍 항공사업부 330억에 인수…항공부품 진출",
+          "link": "http://www.ferrotimes.com/news/articleView.html?idxno=51963",
           "press": "",
-          "date": "2026-12-07"
+          "date": "2026-12-09"
         }
       ],
       "rank": 1
     },
     {
-      "keyword": "장현성",
+      "keyword": "lg cns",
       "traffic": "200+",
-      "blogTotal": 42518,
-      "newsTotal": 66890,
-      "recentToday": 38,
+      "blogTotal": 122611,
+      "newsTotal": 155511,
+      "recentToday": 100,
       "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "\"아내도 유명 배우의 딸이었다고?\" 장현성 프로필 나이·학력·아내 ....",
-          "link": "https://blog.naver.com/kwonsuwn/224502026873",
-          "blogger": "연예가 소식지",
-          "date": "2026-12-05"
+          "title": "센터 완공이 곧 이익일까? LG CNS 데이터센터 실적 읽기",
+          "link": "https://blog.naver.com/ahyun_0508/224507528967",
+          "blogger": "현명한 머니생활",
+          "date": "2026-12-08"
         },
         {
-          "title": "장현성 이혼설 터졌다는데, 검색 폭주한 진짜 이유 알고보니 따로 ....",
-          "link": "https://blog.naver.com/yoonno580812/224509112174",
-          "blogger": "yoonno580812님의 블로그",
+          "title": "LG에너지솔루션·LG CNS 해킹 사태 향후 예측 완벽 정리! 단기 복구 vs ....",
+          "link": "https://blog.naver.com/smilestory84/224507065414",
+          "blogger": "정보정리남",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "LG CNS 2,349억 AI 계약 터졌다, 이젠 기대해도 될까? 주주들이 주목할 ....",
+          "link": "https://blog.naver.com/insilhana/224509169141",
+          "blogger": "HH story | 주식과 생활경제",
           "date": "2026-12-09"
         },
         {
-          "title": "장현성 프로필 아내 양희정 누구? 장인 양택조부터 두 아들 근황까....",
-          "link": "https://blog.naver.com/asd63455/224509094525",
-          "blogger": "낭만정치",
-          "date": "2026-12-08"
+          "title": "LG에너지솔루션 하락·LG CNS 상승｜오늘 주가가 엇갈린 이유와 두 종....",
+          "link": "https://blog.naver.com/kjh030201_/224507733733",
+          "blogger": "나는 나 답게 살아간다",
+          "date": "2026-12-07"
         },
         {
-          "title": "장현성 프로필 나이 와이프 아들 장인 양택조, 아내 양희정 명문대 ....",
-          "link": "https://blog.naver.com/diacpqpqp/224508514662",
-          "blogger": "K 에디트",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "장현성 프로필 나이 아내 양희정 아들 자녀 장인 양택조 간 이식 고....",
-          "link": "https://blog.naver.com/gnh0-1/224506686550",
-          "blogger": "Bpadae",
+          "title": "LG CNS 2,349억원 AI 학습 인프라 공급계약, 실적에 어떤 의미일까",
+          "link": "https://blog.naver.com/stylenancha/224507657991",
+          "blogger": "캐시온도",
           "date": "2026-12-08"
         }
       ],
       "topNews": [
         {
-          "title": "[스브스夜] '동상이몽2' 장현성♥양희정, '은혼식' 기념하며 진심 담은...",
-          "link": "https://ent.sbs.co.kr/news/article.do?article_id=E10010325685&plink=ORI&cooper=NAVER",
+          "title": "해커에 뚫린 클라우드…전산업 비상",
+          "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367259",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         },
         {
-          "title": "'동상이몽2' 장항준, \"연기력이 아니었다면 어떻게 서울예대 임수정 만...",
-          "link": "https://ent.sbs.co.kr/news/article.do?article_id=E10010325684&plink=ORI&cooper=NAVER",
+          "title": "오픈네트웍시스템, 27년 만에 '오픈엔'으로···기업 AI 사업 확대",
+          "link": "http://www.finomy.com/news/articleView.html?idxno=269374",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         },
         {
-          "title": "제이블랙X마리 부부, 다음주 '동상이몽2' 출연",
-          "link": "https://enter.etoday.co.kr/news/view/306403",
+          "title": "반도체·전력기기·K뷰티 ‘청신호’, 증권·엔터는 ‘적신호’ 속 반전...",
+          "link": "https://magazine.hankyung.com/business/article/202612025876b",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         },
         {
-          "title": "장현성, '임수정 닮은' 예대 여신 ♥아내 공개..알고 보니 양택조 딸 “...",
-          "link": "http://www.osen.co.kr/article/G1112921039",
+          "title": "\"LG엔솔發 후폭풍, K산업계 사이버공격 경계령\"…'모의해킹·24시간 관제...",
+          "link": "https://www.newsis.com/view/NISX20261209_0003901768",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         },
         {
-          "title": "'동상이몽2'양희정, 장현성 연애 때 '의부증' 고백…공연 20번 넘게 봐",
-          "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630324",
+          "title": "LG전자, 해킹 여파에 사흘째 사내 업무시스템 ‘먹통’",
+          "link": "https://www.metroseoul.co.kr/article/20261209500371",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         }
       ],
       "rank": 2
     },
     {
-      "keyword": "핫픽스",
-      "traffic": "200+",
-      "blogTotal": 42481,
-      "newsTotal": 2351,
-      "recentToday": 29,
+      "keyword": "lng선",
+      "traffic": "1000+",
+      "blogTotal": 189613,
+      "newsTotal": 104727,
+      "recentToday": 100,
       "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "Hotfix 뜻 핫픽스와 패치 업데이트는 뭐가 다를까",
-          "link": "https://blog.naver.com/remainmemory2023/224503587234",
-          "blogger": "담록",
-          "date": "2026-12-04"
+          "title": "LNG선 관련주 총정리 – 발주 4.5배 늘 때 중국이 32척 가져갔다",
+          "link": "https://blog.naver.com/tgtgjr5/224506291792",
+          "blogger": "mmmmmmm",
+          "date": "2026-12-06"
         },
         {
-          "title": "서브노티카 2 멀티에서 캐릭터가 안 보일 때｜타르 트렉 핫픽스 버....",
-          "link": "https://blog.naver.com/recordsforest/224507849255",
-          "blogger": "기록의 숲",
-          "date": "2026-12-08"
+          "title": "LNG선 직접 보고 온 후기, LNG 선박 크기·가격·관련주까지 풀어봤어....",
+          "link": "https://blog.naver.com/brainette2026/224472509593",
+          "blogger": "라루투월드",
+          "date": "2026-11-11"
         },
         {
-          "title": "와우 포에버 12월 1일 대형 핫픽스 총정리, 생명력 25% 상향부터 첫 공....",
-          "link": "https://blog.naver.com/tidytip/224500715452",
-          "blogger": "티디의 IT·생활꿀팁",
-          "date": "2026-12-02"
+          "title": "LNG선 위의 공은 어디로 사라졌을까?",
+          "link": "https://blog.naver.com/purenotelab/224410820445",
+          "blogger": "Pure Note Lab",
+          "date": "2026-09-24"
         },
         {
-          "title": "와우 포에버 패치 정리｜12월 핫픽스 바뀐 점과 10일 공격대 열리기 ....",
-          "link": "https://blog.naver.com/choiyoung9716/224504750416",
-          "blogger": "게임레이더",
-          "date": "2026-12-05"
+          "title": "️LNG선과 LPG선은 어떻게 다를까?｜가스를 액체로 운반하는 이유",
+          "link": "https://blog.naver.com/haehakyeon/224449058977",
+          "blogger": "국립목포해양대학교·해사대학 정보",
+          "date": "2026-10-26"
         },
         {
-          "title": "[TFT] 롤체 19.1B 핫픽스 패치노트",
-          "link": "https://blog.naver.com/bomi3628/224502933198",
-          "blogger": "Algedi의 게임블로그",
-          "date": "2026-12-03"
+          "title": "lng선은 영하 162도 화물을 싣고 어떻게 바다를 건널까",
+          "link": "https://blog.naver.com/chltmdgmlgo/224497788391",
+          "blogger": "언제나 작가, 검은별 :: BLACK STAR ::",
+          "date": "2026-11-30"
         }
       ],
       "topNews": [
         {
-          "title": "전투 조작감·던전 구조까지 뜯어고친다! 넥슨 '엠버스 오브 더 언크라...",
-          "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228741",
+          "title": "페로타임즈 손바닥뉴스 12월9일(수)",
+          "link": "http://www.ferrotimes.com/news/articleView.html?idxno=51961",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         },
         {
-          "title": "펄어비스 '붉은사막', 출시 9개월 만에 누적 판매량 700만 장 돌파",
-          "link": "http://game.dailyesports.com/view.php?ud=2026120812520082443da15d9d2_26",
+          "title": "한화오션, 3.2조 원 규모 LNG선 수주… 역대 최대 상선 계약",
+          "link": "https://www.mediawatch.kr/news/article.html?no=262075",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         },
         {
-          "title": "Acronis 백업 플러그인 취약점 악용 중…cPanel 1.9.4는 다운그레이드해...",
-          "link": "https://www.wikitree.co.kr/articles/1180880",
+          "title": "한화오션, LNG선 10척에 3조 2,222억원 확보…역대 최대 상선 계약에 주...",
+          "link": "https://www.jemin.com/news/articleView.html?idxno=850917",
           "press": "",
-          "date": "2026-12-06"
+          "date": "2026-12-09"
         },
         {
-          "title": "[긴급 보안점검] IBM·빔·팀뷰어·장고 취약점 19건…KISA, 보안 업데이...",
-          "link": "https://www.dailysecu.com/news/articleView.html?idxno=209992",
+          "title": "한화오션 LNG선 10척 3.2조 잭팟…K조선 “美 LNG만 믿는다”",
+          "link": "https://www.joongang.co.kr/article/25485962",
           "press": "",
-          "date": "2026-12-05"
+          "date": "2026-12-09"
         },
         {
-          "title": "프풋 2 개발진 \"전작의 문제였던 레벨·P2W, 과감히 없앴다\"",
-          "link": "https://www.gamemeca.com/mv.php?inflow=naver&gid=1784498",
+          "title": "한화오션, 3.2조 규모 LNG선 10척 수주⋯창사이래 최대 단일계약",
+          "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602898",
           "press": "",
-          "date": "2026-12-02"
+          "date": "2026-12-09"
         }
       ],
       "rank": 3
     },
     {
-      "keyword": "공무원시험",
-      "traffic": "100+",
-      "blogTotal": 1499053,
-      "newsTotal": 374069,
-      "recentToday": 17,
+      "keyword": "자율 주행택시",
+      "traffic": "200+",
+      "blogTotal": 155584,
+      "newsTotal": 66983,
+      "recentToday": 100,
       "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "7급 공무원 시험과목 및 2027년 시험일정 PSAT 개편사항 총정리",
-          "link": "https://blog.naver.com/minheuicho00/224504028398",
-          "blogger": "민돌이 교육일기",
+          "title": "서울 무인택시 운행, 상암 레벨4 자율주행 택시 이용 방법은?",
+          "link": "https://blog.naver.com/kngtech/224509676863",
+          "blogger": "케이앤지테크",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "운전석에 아무도 없는데 택시가 달린다고? 12월 15일 서울에서 시작....",
+          "link": "https://blog.naver.com/vanilla_chacha/224506135494",
+          "blogger": "vanilla_chacha님의 블로그",
           "date": "2026-12-06"
         },
         {
-          "title": "공무원 시험 AI 부정행위 처벌·보안검색 확인하는 법 4단계",
-          "link": "https://blog.naver.com/kang_hxuk/224502860755",
-          "blogger": "이슈콕 오늘의 핫이슈 한눈에",
+          "title": "우리나라 자율주행 택시 어디까지 왔나… 지금 탈 수 있는 곳과 남....",
+          "link": "https://blog.naver.com/newjeo/224503858839",
+          "blogger": "HOUSE & HOME 하우스앤홈",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "AI 택시 시대가 온다! 운전자 없는 무인 자율주행 택시의 현재와 미....",
+          "link": "https://blog.naver.com/dlatjdtn1997/224503605879",
+          "blogger": "깁미더머니",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "로보택시란? 운전기사 없는 자율주행 택시의 등장",
+          "link": "https://blog.naver.com/twism1/224502339240",
+          "blogger": "지미의 무비로그",
           "date": "2026-12-03"
-        },
-        {
-          "title": "공무원 시험 AI 부정행위, 내년엔 이렇게 막아요",
-          "link": "https://blog.naver.com/ellie-ai/224505257372",
-          "blogger": "엘리의 배움과 발견",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "공무원 시험 도전해 볼까? 9급 추천 이유와 준비방법",
-          "link": "https://blog.naver.com/hackers_pass/224504218462",
-          "blogger": "공무원 교육 1위 해커스공무원",
-          "date": "2026-12-06"
-        },
-        {
-          "title": "9급 지방직 공무원 시험 2027 개편 총정리, 한능검 대체부터 과목별 ....",
-          "link": "https://blog.naver.com/naughty2boys/224506248221",
-          "blogger": "매일 성장하는 엄마 되기 프로젝트",
-          "date": "2026-12-06"
         }
       ],
       "topNews": [
         {
-          "title": "공직사회 존중 요구 속…이준호 부산시의원, 5년 연속 '존경하는 시의원...",
-          "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319456",
+          "title": "오토노머스에이투지, 가네마쯔 투자 유치",
+          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892050",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         },
         {
-          "title": "뉴욕판 '부자 증세'…상위 1%·월가 정조준, 연 10조원 더 걷는다",
-          "link": "https://www.mt.co.kr/world/2026/12/09/2026120902452670505",
+          "title": "일본 자율주행 상용화 속도낸다… 오토노머스에이투지, 가네마쯔 투자로...",
+          "link": "https://kr.aving.net/news/articleView.html?idxno=1817989",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         },
         {
-          "title": "정직한 사람들을 바보로 만들었다",
-          "link": "https://www.chosun.com/politics/politics_general/2026/12/09/MRONYTMHTVHNDHYQ3ZONWMXL4U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "title": "“日서 해외 전략투자 유치”..오토노머스에이투지, ‘로이’ 앞세워 일...",
+          "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63415",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         },
         {
-          "title": "서울시 공무원 시험도 AI?",
-          "link": "https://www.chosun.com/national/national_general/2026/12/09/HJTZWMY7ORFZDFOD3HDWEBJGJA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "title": "137년 日 종합상사가 선택한 한국 자율주행 기술⋯에이투지, 첫 해외 투...",
+          "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602889",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         },
         {
-          "title": "춤추는 시장·공무원 AI 영상, '소통'인가 '홍보 과잉'인가, 순천시 공직...",
-          "link": "https://www.ngonews.kr/news/articleView.html?idxno=245507",
+          "title": "테슬라 목표주가 낮아져, 스페이스X와 합병 불확실성 커지고 AI 신사업 ...",
+          "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454046",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         }
       ],
       "rank": 4
     },
     {
-      "keyword": "알가라파 대 알나스르",
-      "traffic": "500+",
-      "blogTotal": 102,
-      "newsTotal": 12,
-      "recentToday": 5,
-      "recentWeek": 16,
+      "keyword": "강민호",
+      "traffic": "2000+",
+      "blogTotal": 114783,
+      "newsTotal": 152046,
+      "recentToday": 100,
+      "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "12월 9일 알가라파VS알나스르, 비야레알VS사바FK, 비킹FKVS페예노르트, ....",
-          "link": "https://choborini.tistory.com/5094",
-          "blogger": "스포츠분석초보린이",
-          "date": "2026-12-08"
+          "title": "삼성, 강민호 네 번의 FA 211억…첫 반지 낀 41세 포수가 \"돈보다 권리\"....",
+          "link": "https://blog.naver.com/health-119/224503816238",
+          "blogger": "9회말 투아웃",
+          "date": "2026-12-04"
         },
         {
-          "title": "알나스르 대 알콰디시야흐 경기 결과 및 사우디 프로리그 중계 시청....",
-          "link": "https://blog.naver.com/fjqjqhtm1/224504697041",
-          "blogger": "오늘의 정보노트",
-          "date": "2026-12-05"
+          "title": "강민호 211억 계약 의미 총정리, 삼성이 그를 선택한 이유",
+          "link": "https://blog.naver.com/positive426/224499579078",
+          "blogger": "TOTONY SPORTS",
+          "date": "2026-12-01"
         },
         {
-          "title": "호날두 988골, 1000골까지 언제? 남은 12골 달성 시점 예상과 기록 총정....",
-          "link": "https://blog.naver.com/crashkey/224505771927",
-          "blogger": "스포츠 기록을 남기는 자",
+          "title": "\"23년을 기다렸다...\" 강민호 그토록 기다린 우승 반지",
+          "link": "https://blog.naver.com/twin_bar/224475723629",
+          "blogger": "이슈핫톡",
+          "date": "2026-11-13"
+        },
+        {
+          "title": "[역사속 FA] \"삼성의 80억 제안을 들고 롯데 사무실로...\" 그때 강민호....",
+          "link": "https://blog.naver.com/greenworldcup/224505478161",
+          "blogger": "오늘 스포츠 이슈 한눈에",
           "date": "2026-12-06"
         },
         {
-          "title": "호날두 1000골까지 단 12골! 988호골 업적·달성 시점·일정 총정리",
-          "link": "https://blog.naver.com/dysum/224505048074",
-          "blogger": "잡동사니",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "12.9 AFC 챔피언스리그_ 알 가라파 VS 알 나스르 戰 승부 예측 분석, 중....",
-          "link": "https://blog.naver.com/hms3913/224508125254",
-          "blogger": "데일리 인포 브리핑 아카이브 실시간 검색 이슈",
-          "date": "2026-12-08"
+          "title": "강민호 우승 23년 만에 꿈 이뤘는데, 구자욱 이적 날 남긴 한마디",
+          "link": "https://blog.naver.com/honeytip_gary/224503398032",
+          "blogger": "핫핫이슈이슈",
+          "date": "2026-12-04"
         }
       ],
       "topNews": [
         {
-          "title": "'충격, 4골차 굴욕이라니' 천하의 크리스티아누 호날두 무기력하게 당했...",
-          "link": "https://www.sportschosun.com/football/2026-09-16/202609160100108300007035",
+          "title": "구자욱, 삼성 팬 향한 눈물의 고별사 \"감사한 마음 진심\"",
+          "link": "https://www.newscj.com/news/articleView.html?idxno=3455947",
           "press": "",
-          "date": "2026-09-15"
+          "date": "2026-12-09"
         },
         {
-          "title": "\"땡큐!박주호\" 울산-서울 모두 부리람X멜버른과 '홈'-빗셀고베,상하이 ...",
-          "link": "https://www.sportschosun.com/football/2025-08-15/202508150100102870014116",
+          "title": "양의지·강민호의 15년 천하, 허인서가 끝냈다 [골든글러브]",
+          "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501254",
           "press": "",
-          "date": "2025-08-15"
+          "date": "2026-12-09"
         },
         {
-          "title": "'1000골까지 -85골' 호날두 멀티골 작렬, 알나스르 2-0 승리 견인",
-          "link": "http://www.footballist.co.kr/news/articleView.html?idxno=192205",
+          "title": "황금장갑 없어도 골든글러브 시상식 들었다놨다...이게 ‘우승 포수’ ...",
+          "link": "https://www.seoul.co.kr/news/sport/baseball/2026/12/09/20261209500109?wlog_tag3=naver",
           "press": "",
-          "date": "2024-11-30"
+          "date": "2026-12-09"
         },
         {
-          "title": "[ACLE 종합] 선두권 광주, 하위권 포항, 전패 울산… 서아시아는 '사우디...",
-          "link": "http://www.footballist.co.kr/news/articleView.html?idxno=192055",
+          "title": "“내 전성기 시절 못지않다”던 포수 유망주, 36년 만에 새 역사 썼다…...",
+          "link": "http://www.osen.co.kr/article/G1112921123",
           "press": "",
-          "date": "2024-11-28"
+          "date": "2026-12-09"
         },
         {
-          "title": "\"이정효 감독과 불화설\"→\"호날두 넘었다\" '아시아의 왕' 아사니 \"우린 ...",
-          "link": "https://www.sportschosun.com/football/2024-11-28/202411280100186960029680",
+          "title": "'AI로 복지 사각지대 해법 찾다'… 숭실대 글로벌미디어학부, 전국 AI 혁...",
+          "link": "https://www.welfarenews.net/news/articleView.html?idxno=213403",
           "press": "",
-          "date": "2024-11-28"
+          "date": "2026-12-09"
         }
       ],
       "rank": 5
     },
     {
-      "keyword": "al-gharafa vs al-nassr",
-      "traffic": "200+",
-      "blogTotal": 292,
-      "newsTotal": 0,
-      "recentToday": 2,
-      "recentWeek": 5,
-      "topBlogs": [
-        {
-          "title": "[축구_ACL2·ACLE·EFL챔_12경기_2026-12-09]7965알쇼르타:E벵골,J알후세:알시....",
-          "link": "https://blog.naver.com/a10xxxx7334/224508236085",
-          "blogger": "프로토 데이터랩",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "AFC 챔피언스 리그 엘리트 및 투 참가 클럽(한국)",
-          "link": "https://blog.naver.com/stockportcountyfc/223896983469",
-          "blogger": "스톡포트카운티1883",
-          "date": "2025-06-12"
-        },
-        {
-          "title": "스페인 대표팀 명단(2024년 10월 / 덴마크 & 세르비아)",
-          "link": "https://blog.naver.com/96247104/223607352165",
-          "blogger": "★Spirit of Soccer",
-          "date": "2024-10-05"
-        },
-        {
-          "title": "[ACLE] '호날두 2골 폭발!' 알 나스르, 알 가라파 3-1 격파...5G 무패+2위 ....",
-          "link": "https://blog.naver.com/soccernews96/223673109741",
-          "blogger": "⚽ 종합 축구뉴스 | 축구 소식통",
-          "date": "2024-11-26"
-        },
-        {
-          "title": "[데일리 IL] 10월 12~13일 AFC 챔피언스리그 엘리트 경기별 부상자 명단 ....",
-          "link": "https://blog.naver.com/happily722/224438626903",
-          "blogger": "데일리 IL",
-          "date": "2026-10-12"
-        }
-      ],
-      "topNews": [],
-      "rank": 6
-    },
-    {
-      "keyword": "비야레알 대 sabah",
-      "traffic": "200+",
-      "blogTotal": 13,
-      "newsTotal": 0,
-      "recentToday": 1,
-      "recentWeek": 2,
-      "topBlogs": [
-        {
-          "title": "[축구_UCL_09경기_2026-12-09]비야레알:사바FK,비킹FK:페예노르,바이뮌헨:....",
-          "link": "https://blog.naver.com/a10xxxx7334/224508205163",
-          "blogger": "프로토 데이터랩",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "12/9 챔스 비킹 페예노르트, 비야레알 사바흐 새벽 두 경기, 24위 선 ....",
-          "link": "https://blog.naver.com/drawisart/224507827969",
-          "blogger": "무승부는 예술이다 | 숫자로 보는 스포츠",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "sabah 대 바르셀로나, 챔스 첫 맞대결 결과는?",
-          "link": "https://blog.naver.com/alsgud3221/224492410674",
-          "blogger": "제온소프트",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "비야레알 vs 사바흐 승부예측 — 홈 비야레알 78.2%, 33위 사바흐, 바르....",
-          "link": "https://blog.naver.com/wise_guys/224509020227",
-          "blogger": "Wiseguys 와이즈가이즈",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "축구토토 승무패 73회차 분석 02",
-          "link": "https://blog.naver.com/arsenal87_/224502669741",
-          "blogger": "여러분과 나의 어닝서프라이즈",
-          "date": "2026-12-03"
-        }
-      ],
-      "topNews": [],
-      "rank": 7
-    },
-    {
-      "keyword": "fomc",
+      "keyword": "서울시교육청",
       "traffic": "100+",
-      "blogTotal": 711715,
-      "newsTotal": 484638,
-      "recentToday": 0,
+      "blogTotal": 1594641,
+      "newsTotal": 338909,
+      "recentToday": 100,
       "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "미국 12월 FOMC 발표시간 한국기준 금리 전망과 해외선물 투자 전략 ....",
-          "link": "https://blog.naver.com/ezguide00/224506807287",
-          "blogger": "선물 투자 전문 백팀장",
+          "title": "12월 아이랑 가볼 만한 서울시교육청 도서관 크리스마스 체험·전시 ....",
+          "link": "https://blog.naver.com/gardenee_mom/224500390764",
+          "blogger": "가드니맘의 취향참견",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "정시 입시컨설팅 무료로 받자! 대학입학정보박람회, 서울시교육청 ....",
+          "link": "https://blog.naver.com/appoloo/224505659755",
+          "blogger": "하이 톡톡",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "교육청에 이런 곳이? 누구나 무료로 이용하는 서울시교육청 북카페",
+          "link": "https://blog.naver.com/seohyang1/224504365729",
+          "blogger": "공간이 주는 위로와 일상의 유익함, 지산의 기록",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "서울시교육청 임용 심층면접, 절차와 응시자 유의사항",
+          "link": "https://blog.naver.com/troika_pass/224495237191",
+          "blogger": "면접 트로이카 공식 블로그",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "서울 초등학교 입학준비금 2027 신청, 지원금 20만원 받으려면? (서울....",
+          "link": "https://blog.naver.com/huixing/224507873728",
+          "blogger": "시시콜콜 결제 이야기",
           "date": "2026-12-07"
-        },
-        {
-          "title": "「2026년 12월 FOMC 금리 인상 전망｜한국 증시·코스피·환율·반도체 ....",
-          "link": "https://blog.naver.com/todayharuu/224506062309",
-          "blogger": "투자하는하루",
-          "date": "2026-12-06"
-        },
-        {
-          "title": "FOMC란? 미국의 금리 결정이 주식시장과 환율에 미치는 영향",
-          "link": "https://blog.naver.com/so0ng2/224505751534",
-          "blogger": "숭이의 짠테크",
-          "date": "2026-12-06"
-        },
-        {
-          "title": "12월 FOMC 금리 발표 시간, 전문가 93명이 모두 인상을 예상한 이유",
-          "link": "https://blog.naver.com/food_reviewer_hj/224506905850",
-          "blogger": "지니의 먹방 로그",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "FOMC 뜻과 금리나 국내 주식과 무슨 관련일까?",
-          "link": "https://blog.naver.com/englishathome/224506398274",
-          "blogger": "주야비 차트분석",
-          "date": "2026-12-06"
         }
       ],
       "topNews": [
         {
-          "title": "유럽증시, 미 연준 '베이비스텝' 예상하며 대부분 소폭 하락… 스텔란티...",
-          "link": "https://www.newspim.com/news/view/20261209000034",
+          "title": "[AI시대 교육 현장] AI에 뇌를 뺏기지 않으려면 위탁 말고 주도하라",
+          "link": "https://www.naeil.com/news/read/611666?ref=naver",
+          "press": "",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "서울시교육청, 생각하는 힘 키우고 AI로 학생 성장 돕는다",
+          "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502512",
+          "press": "",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "장애 대학생 시험 편의, 신청부터 이의제기까지…대교협 매뉴얼 배포",
+          "link": "https://www.newspim.com/news/view/20261209000130",
+          "press": "",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "교사가 채점하고 AI로 점검…서울교육청, 서·논술형 통지표 14일 제공",
+          "link": "https://www.newspim.com/news/view/20261209000209",
+          "press": "",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "서울교육청, 서·논술형 평가결과 14일 제공…교사 채점·AI 점검",
+          "link": "https://www.news1.kr/society/education/6380499",
+          "press": "",
+          "date": "2026-12-09"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "keyword": "합병증",
+      "traffic": "1000+",
+      "blogTotal": 3172472,
+      "newsTotal": 390834,
+      "recentToday": 100,
+      "recentWeek": 100,
+      "topBlogs": [
+        {
+          "title": "눈·신장·심장까지 망가뜨리는 당뇨병, 놓치면 안 되는 합병증 증상",
+          "link": "https://blog.naver.com/momoparkdns/224507869593",
+          "blogger": "모모의 사소한 궁금증",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "당뇨병 초기 합병증 5가지... 눈이 침침하고 소변에 거품이 생긴다면....",
+          "link": "https://blog.naver.com/lllwlll1985/224503986163",
+          "blogger": "아이 셋, 일본생활❤️",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "당뇨병, 진짜 무서운 건 '혈당'보다 '합병증'입니다 (종류부터 예방....",
+          "link": "https://blog.naver.com/dferful123/224505494772",
+          "blogger": "선우네 블로그",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "간경화 합병증 증상 5가지, 응급실 가야 하는 위험 신호 정리",
+          "link": "https://blog.naver.com/uslife_486/224503367465",
+          "blogger": "Us, Life 486",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "산재 치료 끝났는데 병원비는? 합병증 예방관리 대상·신청방법",
+          "link": "https://blog.naver.com/by_jane86/224502584756",
+          "blogger": "오늘쏙",
+          "date": "2026-12-03"
+        }
+      ],
+      "topNews": [
+        {
+          "title": "산부인과의사회 \"임신중지약 안전관리체계 구축 시급\"",
+          "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018504",
+          "press": "",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "\"작은 담석도 염증·합병증 유발…크기만 보고 안심 말아야\"",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776737",
+          "press": "",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "국경없는 의사회 “수단, 가뭄·원조 감소로 영양실조 심화”",
+          "link": "https://www.yakup.com/news/index.html?mode=view&cat=13&nid=336384",
+          "press": "",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "미프지미소 허가에 산부인과醫 \"전문의 처방 의무화해야\"",
+          "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045343",
+          "press": "",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "아도의원 강남 박승원 대표원장, 실리프팅 브랜드 ‘압토스’ 공식 앰버...",
+          "link": "https://www.hinews.co.kr/view.php?ud=2026120912580380129284fa285d_48",
+          "press": "",
+          "date": "2026-12-09"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "keyword": "황보라",
+      "traffic": "1000+",
+      "blogTotal": 31638,
+      "newsTotal": 41818,
+      "recentToday": 26,
+      "recentWeek": 100,
+      "topBlogs": [
+        {
+          "title": "✨️✨️황보라 프로필 필모그래피✨️✨️",
+          "link": "https://blog.naver.com/yoonhee3939/224442464772",
+          "blogger": "오늘의 로맨스",
+          "date": "2026-10-15"
+        },
+        {
+          "title": "황보라 후원 어린이 손편지에 뭉클! 43세 나이 프로필 남편 김영훈 ....",
+          "link": "https://blog.naver.com/oobom_/224457754881",
+          "blogger": "누아엘 픽 | NUAEL PICK",
+          "date": "2026-10-29"
+        },
+        {
+          "title": "황보라 결혼기념일도 몰랐다, 김용건 며느리가 남편에게 '미안해' ....",
+          "link": "https://blog.naver.com/hotissue_diary/224493318846",
+          "blogger": "핫이슈 다이어리",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "황보라 명품 패딩 5만원에 팔았다니 남편 차현우 아들 김용건 하정....",
+          "link": "https://blog.naver.com/homepicknote/224464379439",
+          "blogger": "보라네체크인",
+          "date": "2026-11-04"
+        },
+        {
+          "title": "황보라 결혼 나이 · 임신 · 출산 · 시험관 시술 과정 총정리",
+          "link": "https://blog.naver.com/love10_100/224448185907",
+          "blogger": "임신출산육아 마당",
+          "date": "2026-10-20"
+        }
+      ],
+      "topNews": [
+        {
+          "title": "‘김용건 며느리’ 황보라, 대가족 여행에 인덕션까지 등장…“식당 갈...",
+          "link": "https://sports.donga.com/ent/article/all/20261208/135165796/1",
           "press": "",
           "date": "2026-12-08"
         },
         {
-          "title": "美 고용 6000명 줄어도 실업률 4%…연준 금리 셈법 달라지나",
-          "link": "https://www.g-enews.com/view.php?ud=2026120820205587769a1f309431_1",
+          "title": "‘김용건 며느리’ 황보라, 물욕 없다..♥남편에 “맨날 사지 말라고”...",
+          "link": "http://www.osen.co.kr/article/G1112921025",
           "press": "",
           "date": "2026-12-08"
         },
         {
-          "title": "미국 금리 발표시간 한국시간은?…트럼프 '대폭 인하' 압박, FOMC 점도표...",
-          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634580",
+          "title": "배우 한그루, 과거 우울증 고백",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16296808",
           "press": "",
           "date": "2026-12-08"
         },
         {
-          "title": "미 국채가, 단위노동비용 급락 속 FOMC 대기하며 강보합",
-          "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448627",
+          "title": "변비가 너무 심해 허리둘레 2인치 차이…해결 방법은 '단 30초'",
+          "link": "http://www.atstar1.com/news/articleView.html?idxno=6041649",
           "press": "",
           "date": "2026-12-08"
         },
         {
-          "title": "美 금리 인상 확실… “채권 투자, 단기채 위주로 해야”",
-          "link": "https://www.chosun.com/economy/money/2026/12/09/R3OHDTZLYNGZBOUINWWS4O7R7Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "title": "\"8일 연속 시도하다 난청\"…배기성·이은비, 2세 재도전→역술인 \"아들...",
+          "link": "https://www.tvreport.co.kr/entertainment/article/1096445/",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-12-06"
         }
       ],
       "rank": 8
     },
     {
-      "keyword": "교통",
+      "keyword": "australia vs new zealand",
       "traffic": "200+",
-      "blogTotal": 35596687,
-      "newsTotal": 10734709,
-      "recentToday": 0,
-      "recentWeek": 100,
+      "blogTotal": 40584,
+      "newsTotal": 19012,
+      "recentToday": 6,
+      "recentWeek": 80,
       "topBlogs": [
         {
-          "title": "2027년 새롭게 시행되는 교통법규",
-          "link": "https://blog.naver.com/gmd8255/224503583574",
-          "blogger": "우리차차",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "“내 잘못도 아닌데…” 교통사고 기록, 이제 삭제 요구 가능",
-          "link": "https://blog.naver.com/dean4001/224504183698",
-          "blogger": "고양이집사 리샤's 포스트 IT",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "제5차 광역교통 시행계획 12월 8일 공청회, 국가철도망에서 빠진 노....",
-          "link": "https://blog.naver.com/ktk5711/224505241258",
-          "blogger": "하루의 인사이트",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "2027년 울산 70세 이상 어르신 교통비 지원 안내 - 모두의 카드 신청 ....",
-          "link": "https://blog.naver.com/ulsan_nuri/224501336530",
-          "blogger": "울산광역시 공식 블로그",
+          "title": "아직 ~해볼 기회가 없었어! 경험이 없는 것과 기회가 없었던 것의 차....",
+          "link": "https://blog.naver.com/mrkebi/224501108276",
+          "blogger": "하루 하나, 진짜 써먹는 영어",
           "date": "2026-12-02"
         },
         {
-          "title": "담양군 모두의카드 청소년 대중교통 환급 지원 확대! 환급금·신청....",
-          "link": "https://blog.naver.com/damyanggun/224502980118",
-          "blogger": "담양군",
-          "date": "2026-12-03"
+          "title": "뉴질랜드 북섬 자유여행 코스 총정리! 6박 7일·10박 11일 렌터카 루트....",
+          "link": "https://blog.naver.com/tripidea365/224504381511",
+          "blogger": "살아보니 이런 것들",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "9월29일-10월3일 주간 키워드 검색량 리스트",
+          "link": "https://blog.naver.com/zeenty/224063155366",
+          "blogger": "지니의 아카이브",
+          "date": "2025-11-03"
+        },
+        {
+          "title": "[오세아니아 워홀 꿀팁] 호주 VS 뉴질랜드 집 구하기 완벽 비교! 용어....",
+          "link": "https://blog.naver.com/ilsibul/224461319029",
+          "blogger": "일시불 좋아하는 호뉴 월급쟁이",
+          "date": "2026-11-01"
+        },
+        {
+          "title": "K-ETA 2027: Who Is Exempt, Who Needs It, and the e-Arrival Card",
+          "link": "https://blog.naver.com/koreaitda/224506023399",
+          "blogger": "Korea Itda 한국여행 가이드",
+          "date": "2026-12-06"
         }
       ],
       "topNews": [
         {
-          "title": "성남시, '한국건축문화대상' 국가건축정책위원장상 수상",
-          "link": "https://www.cstimes.com/news/articleView.html?idxno=731169",
+          "title": "AUSTRALIA SOCCER",
+          "link": "https://n.news.naver.com/mnews/article/091/0010381094?sid=104",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-11-28"
         },
         {
-          "title": "대구·경북 흐리고 가끔 비·눈…동해안·산지 최대 80㎜",
-          "link": "https://www.newsis.com/view/NISX20261208_0003900883",
+          "title": "AUSTRALIA SOCCER",
+          "link": "https://n.news.naver.com/mnews/article/091/0010381092?sid=104",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-11-28"
         },
         {
-          "title": "[오늘의 날씨] 10일까지 전국 흐리고 비···강원산지엔 눈",
-          "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409902",
+          "title": "AUSTRALIA SOCCER",
+          "link": "https://n.news.naver.com/mnews/article/091/0010381050?sid=104",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-11-28"
         },
         {
-          "title": "美치고, 팔짝 뛸 日… AI해킹에 정부도 기업도 '몸살'",
-          "link": "https://www.mt.co.kr/world/2026/12/09/2026120819052282024",
+          "title": "AUSTRALIA SOCCER",
+          "link": "https://n.news.naver.com/mnews/article/091/0010381049?sid=104",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-11-28"
         },
         {
-          "title": "아버지 여친의 폭력 피해 도망쳤는데… 지적장애 오빠, 염전서 2년간 강...",
-          "link": "https://www.xportsnews.com/article/2227060",
+          "title": "AUSTRALIA SOCCER",
+          "link": "https://n.news.naver.com/mnews/article/091/0010381014?sid=104",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-11-28"
         }
       ],
       "rank": 9
     },
     {
-      "keyword": "기내식",
-      "traffic": "200+",
-      "blogTotal": 1485353,
-      "newsTotal": 69517,
+      "keyword": "사랑이 온다",
+      "traffic": "1000+",
+      "blogTotal": 0,
+      "newsTotal": 159404,
       "recentToday": 0,
-      "recentWeek": 100,
+      "recentWeek": 0,
       "topBlogs": [
         {
-          "title": "대한항공 특별기내식 23가지 무료, 같은 일반석인데 기내식이 다른 ....",
-          "link": "https://blog.naver.com/jeong091100/224496113779",
-          "blogger": "오후의 경제 노트",
-          "date": "2026-11-29"
-        },
-        {
-          "title": "이스타항공 기내식 사전 주문 추천 이유, 별별 카페 후기",
-          "link": "https://blog.naver.com/jinsim_logs/224508854914",
-          "blogger": "진심가족의 일상 여행",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "대한항공 뉴욕 기내식 솔직 후기 ✈️ 인천-뉴욕 장거리 노선 메뉴·....",
-          "link": "https://blog.naver.com/wjenny96/224506367176",
-          "blogger": "소소한 애개육아 이야기",
+          "title": "“보내줘” 사랑이 온다 36회, 엄마 감옥 갈까 봐 짐 싼 8살 결이의 ....",
+          "link": "https://blog.naver.com/01joblab/224506069710",
+          "blogger": "영일잡도리연구소",
           "date": "2026-12-06"
         },
         {
-          "title": "아시아나항공 시드니 왕복 탑승 후기｜OZ601·OZ602 이코노미 좌석, 셀....",
-          "link": "https://blog.naver.com/familyeducation/224496927761",
-          "blogger": "로지의 영어교육로그",
-          "date": "2026-12-05"
+          "title": "사랑이 온다 몇부작·등장인물·OST, 시청률 17% 자체 최고에 남은 회....",
+          "link": "https://blog.naver.com/13gsb/224499212801",
+          "blogger": "주말 템빨노트",
+          "date": "2026-12-02"
         },
         {
-          "title": "캐세이퍼시픽 인천 홍콩 기내식 좌석 간격 괜찮을까?",
-          "link": "https://blog.naver.com/mywon48/224504626574",
-          "blogger": "뚜로잉 뷰리프",
-          "date": "2026-12-05"
+          "title": "사랑이 온다 37회, 무릎 꿇은 규림과 무진의 결심",
+          "link": "https://blog.naver.com/richplaceinfo/224509004757",
+          "blogger": "풍요이슈공간님의 블로그",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "사랑이 온다 규림 엄마 결말, 안희연 \"엄마가 보고 싶었어요\"… 결혼....",
+          "link": "https://blog.naver.com/hioper12345/224505434580",
+          "blogger": "반짝곰은 드라마를 뿌셔",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "사랑이 온다 재방송, 몇부작과 방송 시간·OTT까지",
+          "link": "https://blog.naver.com/today-pick-note/224506450158",
+          "blogger": "오늘 뭐 볼까",
+          "date": "2026-12-06"
         }
       ],
       "topNews": [
         {
-          "title": "“기내식 안 먹는 승객 기록해”…착륙 뒤 150명 덮쳤다, 무슨 일",
-          "link": "https://www.joongang.co.kr/article/25485844",
+          "title": "김무열·박진영·소지섭 맞붙는다…‘2026 다날 에이판 스타 어워즈’ ...",
+          "link": "https://isplus.com/article/view/isp202612090067",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         },
         {
-          "title": "베트남서 인천 거쳐 미국까지…파라타항공, 환승 예약 도입",
-          "link": "https://www.news2day.co.kr/article/20261208500355",
+          "title": "고윤정, 얼굴이 얼마나 작길래?…휴대폰도 심상찮다",
+          "link": "https://www.sportsseoul.com/news/read/1655464?ref=naver",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         },
         {
-          "title": "트리니티항공, '2026 대한민국 지속가능경영소통대상' 수상",
-          "link": "http://www.breaknews.com/1257991",
+          "title": "‘사랑이 온다’ 박유나, 쇳덩이라 큰소리치더니 뒤에선 눈물…한정판...",
+          "link": "https://www.wikitree.co.kr/articles/1181720",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         },
         {
-          "title": "[단독] 통합 앞둔 대한항공·아시아나 ‘기내식 대란’…주말 지연율 6...",
-          "link": "https://www.hani.co.kr/arti/economy/marketing/1291117.html",
+          "title": "우리를 울린 이야기꾼, 마에다 준을 떠나보내며",
+          "link": "https://www.gameple.co.kr/news/articleView.html?idxno=217196",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         },
         {
-          "title": "\"기내식 안먹는 승객 감시해달라\"…여객기 전달된 수상한 지시, 이유는...",
-          "link": "https://view.asiae.co.kr/article/2026120818452106917",
+          "title": "유명 女가수, 55세 맞아?…연극 관람 인증샷에 “예전이랑 똑같네” [MH...",
+          "link": "https://mhnse.com/news/articleView.html?idxno=1730348",
           "press": "",
-          "date": "2026-12-08"
+          "date": "2026-12-09"
         }
       ],
       "rank": 10
