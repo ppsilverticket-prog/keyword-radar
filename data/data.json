@@ -1,74 +1,74 @@
 {
-  "updatedAt": "2026-12-21T11:31:17.297Z",
+  "updatedAt": "2026-12-21T20:46:41.963Z",
   "source": "live",
   "keywords": [
     {
-      "keyword": "한국",
-      "traffic": "200+",
-      "blogTotal": 92624713,
-      "newsTotal": 58211365,
-      "recentToday": 100,
+      "keyword": "해커",
+      "traffic": "100+",
+      "blogTotal": 483772,
+      "newsTotal": 276888,
+      "recentToday": 69,
       "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "한국을 빛낸 100명의 위인들 4절 가사 뜻 1편(홍길동 임꺽정 삼학사 ....",
-          "link": "https://blog.naver.com/duly0082/224518308518",
-          "blogger": "엄마표 감성 한국사",
-          "date": "2026-12-16"
+          "title": "화이트해커란 정확히 무슨 일을 하는 직업일까",
+          "link": "https://blog.naver.com/ryumaspace/224426563199",
+          "blogger": "RyuMa's Pure Space",
+          "date": "2026-09-30"
         },
         {
-          "title": "한국가스공사 7670억원 투자 결정, 주가 전망과 LNG 관련 호재 분석",
-          "link": "https://blog.naver.com/saelona__/224456718728",
-          "blogger": "어쩜뉴스",
-          "date": "2026-10-28"
+          "title": "화이트해커가 기업 보안 취약점을 찾아 신고하면 처벌받지 않을까....",
+          "link": "https://blog.naver.com/news33net/224524655546",
+          "blogger": "창업일보",
+          "date": "2026-12-21"
         },
         {
-          "title": "26.12.18 뉴스 l 한국은행 지방 이전 갈등 확산…노조 반대 집회에 부....",
-          "link": "https://blog.naver.com/ksw4614/224521271117",
-          "blogger": "_",
-          "date": "2026-12-18"
+          "title": "해킹해도 처벌 안 받는 자격, 정부가 만든다는 화이트해커 제도화 ....",
+          "link": "https://blog.naver.com/groundb_coach/224443197528",
+          "blogger": "그라운드 뱅",
+          "date": "2026-10-16"
         },
         {
-          "title": "2027년 한국은행 금리 결정일 총정리 미국은 올렸는데 한국 언제 더 ....",
-          "link": "https://blog.naver.com/gymconomy/224520808607",
-          "blogger": "짐코노미의 경제 항해⛵️",
-          "date": "2026-12-19"
+          "title": "박진혁 프로필 나이 고향 학력 FBI가 8년째 쫓는 북한 해커",
+          "link": "https://blog.naver.com/ncd1992/224470114032",
+          "blogger": "몽땅 프로필 기도문 인물 정보 초대저널",
+          "date": "2026-11-09"
         },
         {
-          "title": "미국이 한국 자동차까지 겨냥했다…“중국산 부품 세탁” 발언, 대....",
-          "link": "https://blog.naver.com/jalanika1/224512904588",
-          "blogger": "하늘아이 매거진",
-          "date": "2026-12-11"
+          "title": "[이슈 추적] FBI가 8년째 쫓는 북한 해커 실체",
+          "link": "https://blog.naver.com/tamsaj/224470303136",
+          "blogger": "탐사저널",
+          "date": "2026-11-09"
         }
       ],
       "topNews": [
         {
-          "title": "트와이스 정연, 첫 영화 찍자마자 삭발 위기…“나도?” 화들짝(신병 더...",
-          "link": "https://www.heraldmuse.com/article/10976441?ref=naver",
+          "title": "골프장 예약했을 뿐인데 ‘사생활 탈탈’…누구랑 쳤는지까지 털릴 판 ...",
+          "link": "https://www.segye.com/newsView/20261222500528?OutUrl=naver",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "[포토] 장사익·이용식·차미연, 종로구 홍보대사 위촉",
-          "link": "https://www.edaily.co.kr/News/Read?newsId=04257446645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "title": "佛 전통 은행 알케아, 해킹으로 약 3172억 원 탈취당했다…코인 세탁·9...",
+          "link": "https://www.g-enews.com/view.php?ud=202612211541443492fda4f5ab74_1",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "민주당 부산시당, 범천기지창 재배치·부전역 복합환승센터 추진 특위 ...",
-          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3789021",
+          "title": "AI로 무장한 해커들…각국, 사이버 안보 전략 다시 짠다",
+          "link": "https://www.g-enews.com/view.php?ud=202612212025388104fda4f5ab74_1",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "화성특례시, 스포츠과학 접목해 선수 육성·시민 건강 증진",
-          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896924",
+          "title": "SNS의 좀비 알고리즘, 지워도 또… “안전 기능은 연극이었다”[히어로...",
+          "link": "https://www.donga.com/news/Society/article/all/20261221/135242638/1",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "아이들 학원·유치원 안전망 구축…트러스테이, 공간관리 AI 전환",
-          "link": "https://www.mt.co.kr/future/2026/12/21/2026122117234751815",
+          "title": "줄줄이 해킹에 뚫리는 유럽…ECB \"현금 챙겨놔야\"",
+          "link": "https://biz.sbs.co.kr/article_hub/20000354205?division=NAVER",
           "press": "",
           "date": "2026-12-21"
         }
@@ -76,244 +76,86 @@
       "rank": 1
     },
     {
-      "keyword": "사형수",
-      "traffic": "500+",
-      "blogTotal": 883061,
-      "newsTotal": 45494,
-      "recentToday": 100,
+      "keyword": "버거킹",
+      "traffic": "1000+",
+      "blogTotal": 1012209,
+      "newsTotal": 52674,
+      "recentToday": 50,
       "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "[창직 실습] 독서토론 수업안 <사형수 장기기증, 과연 세상의 건강을....",
-          "link": "https://blog.naver.com/forest__girl/224449258500",
-          "blogger": "창의 장용희",
-          "date": "2026-10-21"
-        },
-        {
-          "title": "서울구치소 여자 사형수의 마지막 찬송, 사형장을 눈물바다로 만든 ....",
-          "link": "https://blog.naver.com/pjangro_/224519593876",
-          "blogger": "박효진 장로 공식 블로그",
+          "title": "[버거킹] 올데이스낵 개편, 피칸 파이로얄 2300원과 치즈버거 2500원",
+          "link": "https://blog.naver.com/7starsheep7/224519558289",
+          "blogger": "7starsheep7",
           "date": "2026-12-17"
         },
         {
-          "title": "통일교 신문 세계일보, 사형수 52명 수용 비용 393억원…그래서 사형....",
-          "link": "https://blog.naver.com/koolap/224519480025",
-          "blogger": "뉴스 한상",
+          "title": "버거킹 12월 행사 와퍼 4900원 할인 20일까지 딜리버리 불가와 제외 매....",
+          "link": "https://blog.naver.com/heyhey0407/224516276039",
+          "blogger": "헤이의 맛팁꿀팁",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "버거킹 와퍼 할인 행사 4900원, 12월 행사 기간 및 주문 시 주의사항",
+          "link": "https://blog.naver.com/thefirstlife1111/224516353240",
+          "blogger": "푸드 스포일러",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "버거킹 와퍼 4900원 행사 12월 20일까지, 버거킹 청담점 방문 후기",
+          "link": "https://blog.naver.com/pygmy_hippo/224517261432",
+          "blogger": "갈색 뚱땡이 | 사랑이네 맛집 로드",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "버거킹 앱(APP) 가입 및 멤버십 혜택 완벽 정리: 와퍼 세트 50% 할인부....",
+          "link": "https://blog.naver.com/tarot_sinsu/224517143089",
+          "blogger": "신수의 일기",
           "date": "2026-12-16"
-        },
-        {
-          "title": "'모세'의 뜻과 유래에 담신 비밀 — \"사형수 모세\" 43억 명이 존경하....",
-          "link": "https://blog.naver.com/goodbetterbest71/224525225433",
-          "blogger": "해피리타 | 은퇴 후 돈 공부와 삶의 사색",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "억울한 사형수 구하려다 판 커진 특별수사! 김명민·김상호·김영애....",
-          "link": "https://blog.naver.com/hms3913/224524347558",
-          "blogger": "데일리 인포 브리핑 아카이브 실시간 검색 이슈",
-          "date": "2026-12-20"
         }
       ],
       "topNews": [
         {
-          "title": "'벌거벗은 세계사' 모세, 사형수·도망자에서 43억 지도자 된 비밀",
-          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3788936",
+          "title": "쿠팡 과징금·식품 담합·프차 줄소송…불황보다 매서웠던 규제 한파[20...",
+          "link": "https://www.news1.kr/industry/distribution/6394107",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "유영철·강호순 등 사형수 52명 수감에 세금 '393억'",
-          "link": "http://www.inews24.com/view/9990299",
+          "title": "스틱인베, 韓 베이컨 시장 선두 에쓰푸드에 700억 투자 [시그널]",
+          "link": "https://www.sedaily.com/article/20129319?ref=naver",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "요르단 \"테러범 9명 사형 집행\" 10년 만에 최대…EU, 유감 표명",
-          "link": "https://www.ikbc.co.kr/article/view/kbc202612210006",
+          "title": "버거킹, 연말 고객 잡기 나섰다…인기 메뉴 앞세워 소비자 공략",
+          "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065615533918747",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "요르단 \"테러범 9명 사형 집행\"…희생자 유족 참관",
-          "link": "https://news.jtbc.co.kr/article/NB12333956?influxDiv=NAVER",
+          "title": "[똑똑한유통] CJ제일제당 프론티어랩스 6기 데모데이, 대상 정원e샵 연말...",
+          "link": "https://www.ekn.kr/web/view.php?key=20261221025266219",
           "press": "",
-          "date": "2026-12-20"
+          "date": "2026-12-21"
         },
         {
-          "title": "유영철·강호순 등 사형수 52명…한 명당 수용 비용 7억 5000만원꼴",
-          "link": "https://www.seoul.co.kr/news/society/2026/12/21/20261221500010?wlog_tag3=naver",
+          "title": "[2026 유통 결산①] K푸드 확장 속 담합·차액가맹금 공정거래 이슈 부상",
+          "link": "https://www.newspost.kr/news/articleView.html?idxno=228690",
           "press": "",
-          "date": "2026-12-20"
+          "date": "2026-12-21"
         }
       ],
       "rank": 2
     },
     {
-      "keyword": "국가장학금",
-      "traffic": "200+",
-      "blogTotal": 378591,
-      "newsTotal": 226763,
-      "recentToday": 100,
+      "keyword": "첼시 대 애스턴 빌라",
+      "traffic": "2000+",
+      "blogTotal": 4883,
+      "newsTotal": 2065,
+      "recentToday": 37,
       "recentWeek": 100,
       "topBlogs": [
-        {
-          "title": "국가장학금은 대학을 다시 들어가면 초기화될까? 편입·재입학 수혜....",
-          "link": "https://blog.naver.com/economicfreedom97/224519810636",
-          "blogger": "더 먼 세상으로, 물류·유통 자격증과 직무교육",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "2027년 국가장학금 신청 기간 및 방법, 소득구간별 지원금 총정리",
-          "link": "https://blog.naver.com/joyfull0310/224510018163",
-          "blogger": "보통날의 지혜",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "2027년 국가장학금 신청방법 총정리(+ 기간 조건 1차 기한)",
-          "link": "https://blog.naver.com/kimss_gym/224516005648",
-          "blogger": "이슈스냅",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "2027년 국가장학금 신청 기간 및 개편된 학자금 지원구간(가~마) 총정....",
-          "link": "https://blog.naver.com/ic11kim/224519593457",
-          "blogger": "엄마의 투자",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "2027 국가장학금 신청기간 1월 7일까지! 예비 대학생도 합격 전에 가....",
-          "link": "https://blog.naver.com/jangyks2/224520574242",
-          "blogger": "감사바이러스",
-          "date": "2026-12-17"
-        }
-      ],
-      "topNews": [
-        {
-          "title": "[패트롤] 경기도-구리시-남양주시-연천군-의정부시",
-          "link": "https://www.ekn.kr/web/view.php?key=20261221022556311",
-          "press": "",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "희망을나누는사람들, 충북 아동 100명 디딤씨앗 장학금…2년간 1억2000만...",
-          "link": "https://www.nspna.com/news/?mode=view&newsid=841783",
-          "press": "",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "[경북 브리핑 모음(12월 21일)] 경북 글로컬대학 4곳, 350억 재투자…첨...",
-          "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612210745056960083",
-          "press": "",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "개교 70년 한남대 'AI 융합·창업·장학금' 삼박자로 미래 100년 연다",
-          "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2242512",
-          "press": "",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "대전대, AI·바이오·스마트한방 신산업 선도…'전국 상위권 취업률' 빛...",
-          "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2242553",
-          "press": "",
-          "date": "2026-12-21"
-        }
-      ],
-      "rank": 3
-    },
-    {
-      "keyword": "최민희",
-      "traffic": "500+",
-      "blogTotal": 41929,
-      "newsTotal": 80778,
-      "recentToday": 100,
-      "recentWeek": 100,
-      "topBlogs": [
-        {
-          "title": "최민희 의원 징계 당원권 정지 2년, 도대체 무슨 발언을 했길래?",
-          "link": "https://blog.naver.com/yigomi/224525471240",
-          "blogger": "\"고미의 일상\"",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "최민희 당원권 정지 2년 확정, 징계 이유와 국회의원직",
-          "link": "https://blog.naver.com/influencer33/224525507278",
-          "blogger": "블루워터",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "최민희 \"민주당에 민주가 없다\"… 다음 국회의원 선거, 정말 못 나오....",
-          "link": "https://blog.naver.com/newexperiment/224525504948",
-          "blogger": "newexperiment",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "최민희 재심, 당원권 정지 2년 확정되면 최고위원직·2028년 총선까지....",
-          "link": "https://blog.naver.com/bet2009/224525328821",
-          "blogger": "cho_issue",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "최민희 당원권 정지 2년 확정, 12월 21일 재심 신청 기각",
-          "link": "https://blog.naver.com/readtheday/224525527725",
-          "blogger": "오늘을 읽는 생활노트",
-          "date": "2026-12-21"
-        }
-      ],
-      "topNews": [
-        {
-          "title": "재심 기각, 중징계 확정…최민희 \"법정서 따질 것\"",
-          "link": "https://news.jtbc.co.kr/article/NB12334121?influxDiv=NAVER",
-          "press": "",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "민생으로 출구 찾는 민주당…최민희 중징계 확정",
-          "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547897",
-          "press": "",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "최민희 당원권 정지 2년 확정…최고위원직 박탈",
-          "link": "http://www.joseilbo.com/news/news_read.php?uid=582324&class=32&grp=",
-          "press": "",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "정청래, 최민희 징계 확정에 \"가처분 신청…최 2년이면 김민석 20년\"",
-          "link": "https://www.news1.kr/politics/assembly/6394353",
-          "press": "",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "\"정치적 사형 선고\" \"김민석 중징계를\"…최민희 중징계 확정, 친청 격앙",
-          "link": "https://www.sidae.com/article/2026122119513128391",
-          "press": "",
-          "date": "2026-12-21"
-        }
-      ],
-      "rank": 4
-    },
-    {
-      "keyword": "부산 kcc 대 창원 lg",
-      "traffic": "1000+",
-      "blogTotal": 50401,
-      "newsTotal": 3471,
-      "recentToday": 98,
-      "recentWeek": 100,
-      "topBlogs": [
-        {
-          "title": "[KBL·WKBL] 12월 21일(월) 부산 KCC vs 창원 LG + 부천 하나은행 vs 인천 신....",
-          "link": "https://blog.naver.com/youthpick_777/224524868298",
-          "blogger": "유스픽 · 국내 스포츠 데이터 분석",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "12월 21일 월요일 저녁 7시 농구 KCC LG 하나은행 신한은행",
-          "link": "https://blog.naver.com/lzs9602/224524736619",
-          "blogger": "스포츠 한눈에",
-          "date": "2026-12-21"
-        },
         {
           "title": "12월 21일 맥아서FCVS센트럴코스트, 부산KCCVS창원LG, 하나은행VS신한은....",
           "link": "https://choborini.tistory.com/5162",
@@ -321,265 +163,423 @@
           "date": "2026-12-21"
         },
         {
-          "title": "12월 21일 부산 KCC vs 창원 LG | 득점 1위 KCC, 4연승 LG의 상승세 막을까? ....",
-          "link": "https://blog.naver.com/ggiggi_1004/224524819575",
-          "blogger": "MATCH REPORT 끼끼맨",
+          "title": "[프리미어리그 분석] 첼시 vs 애스턴 빌라｜11경기 무패 빌라의 상승....",
+          "link": "https://blog.naver.com/asdffadfaf/224524500068",
+          "blogger": "asdffadfaf님의 블로그",
           "date": "2026-12-21"
         },
         {
-          "title": "[KBL] 수원 KT 창원 LG 경기 분석 | 12월 19일 중계 일정 및 전력 비교",
-          "link": "https://blog.naver.com/centbro1/224522572585",
-          "blogger": "배당기록",
-          "date": "2026-12-19"
+          "title": "[26.12.22 잉글랜드 프리미어리그 첼시 vs 애스턴 빌라] 빌라의 첫 패스....",
+          "link": "https://blog.naver.com/sportvayu/224523536118",
+          "blogger": "바요의 스포츠 데이터룸",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "12월 22일 첼시 애스턴 빌라 중계 시간과 쿠팡플레이 시청 안내",
+          "link": "https://blog.naver.com/whitetable_/224525693459",
+          "blogger": "whitetable_님의 블로그",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "첼시 애스턴 빌라 선발 경기시간 부상자 결장자 | 알론소 vs 에메리 ....",
+          "link": "https://blog.naver.com/apexjudge/224525409250",
+          "blogger": "경기판단 챌린지 | 해외축구·NBA AI 퀀트 분석",
+          "date": "2026-12-21"
         }
       ],
       "topNews": [
         {
-          "title": "‘지명 5순위’ 이주영, 존재감은 1순위",
-          "link": "https://www.segye.com/newsView/20261221514869?OutUrl=naver",
+          "title": "'무승부만 6경기'…축구토토 승무패 75회차, 1등 적중금 4억 7000여만원 ...",
+          "link": "https://www.sportschosun.com/football/2026-12-14/202612140100082070006332",
+          "press": "",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "맨시티, 브렌트퍼드 후반 43분 실점하며 무승부…아스널 추격 기회 무산",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773506",
+          "press": "",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "맨유-맨시티, EPL 호령하던 명가들의 추락",
+          "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290048&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+          "press": "",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "[오피셜]'40년만의 강등권' 맨유, 6개월만에 캐릭 '전격 경질'...훈련 중...",
+          "link": "https://www.sportschosun.com/football/2026-11-13/202611130100089960008447",
+          "press": "",
+          "date": "2026-11-12"
+        },
+        {
+          "title": "파리 목숨도 맨유 감독보단 질기겠네...레전드 캐릭 감독도 6개월 만에...",
+          "link": "http://www.spochoo.com/news/articleView.html?idxno=132066",
+          "press": "",
+          "date": "2026-11-12"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "keyword": "광화문 마켓",
+      "traffic": "100+",
+      "blogTotal": 97629,
+      "newsTotal": 20594,
+      "recentToday": 36,
+      "recentWeek": 100,
+      "topBlogs": [
+        {
+          "title": "\"광화문 마켓 2026 운영시간 총정리!\" 무료 입장부터 주말 야경 코스....",
+          "link": "https://blog.naver.com/sangsangtire/224522889456",
+          "blogger": "상상+생각",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "광화문 크리스마스 마켓 일정 운영시간 먹거리 총정리",
+          "link": "https://blog.naver.com/as00131/224522220265",
+          "blogger": "또모찌의 여행한바퀴",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "광화문 크리스마스마켓 운영시간·입장료·주차 총정리, 회전목마 ....",
+          "link": "https://blog.naver.com/elodiewinter/224518570530",
+          "blogger": "방구석 연예가중계",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "광화문 마켓 2026, 산타 사진 21~25일·무료",
+          "link": "https://blog.naver.com/subgeul/224515934963",
+          "blogger": "부지런한 알뜰 생활연구소",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "2026 광화문 크리스마스 마켓 일정·운영시간·주차 꿀팁 총정리",
+          "link": "https://blog.naver.com/onesy72/224519588158",
+          "blogger": "쭈니쌤의 시니어 라이프",
+          "date": "2026-12-17"
+        }
+      ],
+      "topNews": [
+        {
+          "title": "“굿즈 증정-기부 구독… 즐겁게 이어지는 나눔문화 만들 것”",
+          "link": "https://www.donga.com/news/Society/article/all/20261222/135242079/2",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "[웜업터뷰] ‘4연승 중’ LG 만난 이상민 감독 “롱 백코트 주문했다”",
-          "link": "https://m.sports.naver.com/basketball/article/065/0000306613",
+          "title": "\"크리스마스에 눈이 온다면?\"…눈 내리면 더 아름다운 국내 명소 5곳",
+          "link": "https://www.ikbc.co.kr/article/view/kbc202612210072",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "12월 전승 한국가스공사 돌풍, 든든한 골밑에 김민규, 이주영 등 새 동력...",
-          "link": "https://www.smartbizn.com/news/articleView.html?idxno=163105",
+          "title": "13m 대형 트리, 빛의 터널…크리스마스 분위기 어디서 즐길까",
+          "link": "https://www.nc.press/news/articleView.html?idxno=633758",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "KBL, '1000경기 출장' 김도명 심판에 기념패 전달…역대 2번째 금자탑",
-          "link": "https://www.newsis.com/view/NISX20261221_0003917740",
+          "title": "[거기 가봤어] 연말 분위기 사라진 줄 알았다, 광화문에 가기 전까지는...",
+          "link": "https://bizhankook.com/articles/gwanghwamun-year-end-atmosphere.html",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "소노 이정현, KBL 올스타 팬 투표 중간집계 1위…LG 유기상에 5236표 차 ...",
-          "link": "https://isplus.com/article/view/isp202612210047",
+          "title": "청송사과, 서울 지하철역서 도심 축제까지…전국 편의점으로 판로 확대",
+          "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095040",
           "press": "",
           "date": "2026-12-21"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "keyword": "레알 마드리드 cf",
+      "traffic": "1000+",
+      "blogTotal": 28744,
+      "newsTotal": 4801,
+      "recentToday": 11,
+      "recentWeek": 92,
+      "topBlogs": [
+        {
+          "title": "[레알 마드리드 CF] 페데리코 발베르데 선수 재계약 체결",
+          "link": "https://blog.naver.com/xtet007/224504634026",
+          "blogger": "너도밤나무의 풋볼로그⚽️",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "챔피언스리그 15회 우승, 레알 마드리드가 세계 최고의 명문으로 불....",
+          "link": "https://blog.naver.com/rainbow_726/224508323884",
+          "blogger": "스포츠로스팅☕️",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "레알 마드리드, 조세 무리뉴 감독 아래 10연승 (챔스 우승 후보로 떠....",
+          "link": "https://blog.naver.com/gangtefootball/224493347810",
+          "blogger": "강테 풋볼",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "축알못도 알기쉽게 설명해주마 난 너무 멋지더라 레알마드리드 FW공....",
+          "link": "https://blog.naver.com/ygddalchun/224512431766",
+          "blogger": "울산휴대폰성지홈서비스여기다 꽉꽉이팀장의 블로그",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "레알 마드리드 2-1 바르셀로나, 점유율을 내주고 승점 3점을 챙긴 이....",
+          "link": "https://blog.naver.com/ssuggest/224453765221",
+          "blogger": "영군의 즐거운 세상",
+          "date": "2026-10-26"
+        }
+      ],
+      "topNews": [
+        {
+          "title": "\"정말 어려운 결정, 마음이 아프다\"… '2경기 연속골' 비니시우스 벤치...",
+          "link": "https://www.besteleven.com/news/articleView.html?idxno=315072",
+          "press": "",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "[오피셜] 이강인, 스페인 국왕컵 16강서 3부 리그 팀 만난다",
+          "link": "https://isplus.com/article/view/isp202612190026",
+          "press": "",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "[오피셜] '레알 마드리드 격돌' 스페인 4부 팀 레알 아빌라, 2004년생 한...",
+          "link": "https://www.goal.com/kr/뉴스/a/blt56af34961eab637a",
+          "press": "",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "‘누가 나와도 강하다’ 바르사, 말라가 6-0 대파···‘22경기 연속 다...",
+          "link": "https://sports.khan.co.kr/article/202612131318003?pt=nv",
+          "press": "",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "[오피셜] 메시·호날두 기록 넘어섰다! 음바페, 아스널전 멀티골로 POTM…...",
+          "link": "https://www.besteleven.com/news/articleView.html?idxno=314793",
+          "press": "",
+          "date": "2026-12-10"
         }
       ],
       "rank": 5
     },
     {
-      "keyword": "천대엽",
-      "traffic": "2000+",
-      "blogTotal": 12043,
-      "newsTotal": 23673,
-      "recentToday": 91,
+      "keyword": "대진연",
+      "traffic": "500+",
+      "blogTotal": 4718,
+      "newsTotal": 5890,
+      "recentToday": 11,
       "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "천대엽 대법관 누구? 대법원장 권한대행·나이·고향·학력·프로필 ....",
-          "link": "https://blog.naver.com/donnawa365/224511818470",
-          "blogger": "뭐보나",
-          "date": "2026-12-11"
+          "title": "'대진연' 주요 활동과 사건, 미국대사관저 점거부터 조희대 탄핵 찬....",
+          "link": "https://blog.naver.com/wiki-plus/224521577697",
+          "blogger": "위키플러스",
+          "date": "2026-12-18"
         },
         {
-          "title": "천대엽 대법관, 임명 당시부터 현재까지 제기된 논란과 비판",
-          "link": "https://blog.naver.com/jwh7473/224512828073",
-          "blogger": "Done is better than perfect",
-          "date": "2026-12-11"
+          "title": "대진연 뜻, 서울대·고려대 탄핵 찬성 시국선언 동일인물 논란 총정....",
+          "link": "https://blog.naver.com/kangyoso/224521685544",
+          "blogger": "놓치면 새는돈",
+          "date": "2026-12-18"
         },
         {
-          "title": "천대엽 대법관 프로필 나이·고향·학력, 조희대 탄핵 이후 대법원장....",
-          "link": "https://blog.naver.com/leechanhyun_/224511545421",
-          "blogger": "한 사람의 생애, 그 시대의 기록.",
-          "date": "2026-12-10"
+          "title": "대진연 뜻, 같은 이름으로 나온 시국선언문이 \"두 개\"였어요",
+          "link": "https://blog.naver.com/rich1185/224518260180",
+          "blogger": "리치가이",
+          "date": "2026-12-16"
         },
         {
-          "title": "천대엽 프로필 나이 학력 임기 판결 사퇴 조희대 탄핵 대법원장 권....",
-          "link": "https://blog.naver.com/janejane593/224512405184",
-          "blogger": "단어서랍",
-          "date": "2026-12-11"
+          "title": "정체 숨긴 대진연의 비겁한 시국선언",
+          "link": "https://blog.naver.com/parkyonghu-/224522854961",
+          "blogger": "관점을디자인하라",
+          "date": "2026-12-19"
         },
         {
-          "title": "첨대엽 대법원장 권한대행 ㅣ청문회 서면 거짓말 대법 프로필 나이 ....",
-          "link": "https://blog.naver.com/jihoomin_/224512656821",
-          "blogger": "Soo's story",
-          "date": "2026-12-11"
+          "title": "대진연 시국선언 논란, 대학 이름을 내걸었다면 대표성부터 밝혀야",
+          "link": "https://blog.naver.com/dongenerator/224520927426",
+          "blogger": "맛도리용푸",
+          "date": "2026-12-18"
         }
       ],
       "topNews": [
         {
-          "title": "대법 \"천대엽, 전원합의체 심리 진행…법원장 인사 보류\"",
-          "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547864",
+          "title": "공언련 \"MBC, 탄핵 반대 학생에 '극우' 낙인\"…불공정 보도 19건 지적",
+          "link": "https://www.thepublic.kr/news/articleView.html?idxno=332543",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "천대엽 권한대행, 전합 심리·내년 정기인사 진행…법원장 인사는 보류",
-          "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/21/2026122190257.html",
+          "title": "'조희대 탄핵' 대학가 여론, 입맛대로 활용?",
+          "link": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339255",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "검은 넥타이 맨 법관들 \"사법권 독립 수호\"",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903392&plink=ORI&cooper=NAVER",
+          "title": "점심엔 과기대생, 오후엔 고대생?…'曺탄핵 촉구 시위' 또 논란",
+          "link": "https://www.hankyung.com/article/202612212046H",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "'검은 넥타이' 맨 법관대표들 \"탄핵소추 우려·유감‥국민 신뢰 노력\"",
-          "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10002157_37004.html",
+          "title": "曺 탄핵심판 본궤도...'광장' 아닌 '법정'의 시간",
+          "link": "http://www.00news.co.kr/news/articleView.html?idxno=108992",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "천대엽 권한대행, 전합 심리 진행 … 법원장 인사는 유보",
-          "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231509",
+          "title": "\"'85학번 같다'가 칭찬? 민주당이 보는 청년은 허상이다\"",
+          "link": "https://www.pressian.com/pages/articles/2026121816460813496?utm_source=naver&utm_medium=search",
           "press": "",
-          "date": "2026-12-21"
+          "date": "2026-12-19"
         }
       ],
       "rank": 6
     },
     {
-      "keyword": "염경엽",
-      "traffic": "500+",
-      "blogTotal": 37533,
-      "newsTotal": 101480,
-      "recentToday": 62,
-      "recentWeek": 100,
+      "keyword": "opus 5.6",
+      "traffic": "100+",
+      "blogTotal": 2511,
+      "newsTotal": 124,
+      "recentToday": 7,
+      "recentWeek": 56,
       "topBlogs": [
         {
-          "title": "\"원래 이러는 감독이 아닌데..\" LG 트윈스 염경엽 감독, 기존 운영 방....",
-          "link": "https://blog.naver.com/jjccm0316/224525361231",
-          "blogger": "스포러브",
-          "date": "2026-12-21"
+          "title": "Claude 새 모델 Opus 5.6 출시, Fable 5.2 이상의 성능?",
+          "link": "https://blog.naver.com/windai11/224525929517",
+          "blogger": "라난큘러스",
+          "date": "2026-12-22"
         },
         {
-          "title": "염경엽감독 잔여계약기간에도 불구하고 경질?",
-          "link": "https://blog.naver.com/inoinova/224442579826",
-          "blogger": "이노테크랩",
-          "date": "2026-10-15"
+          "title": "클로드 오퍼스 5.6(Claude Opus 5.6) 테스트 소문, 데모는 가짜라는 반박....",
+          "link": "https://blog.naver.com/birdlamp/224491620228",
+          "blogger": "참새 등불의 반짝 소식 한 줌",
+          "date": "2026-11-25"
         },
         {
-          "title": "손혁 코치 염경엽 감독 재회, 넥센 한솥밥에서 적장 맞대결까지 뭐....",
-          "link": "https://blog.naver.com/deshutz/224458648787",
-          "blogger": "IT&SNS",
-          "date": "2026-10-30"
+          "title": "클로드 Opus 5.6 출시일｜아직 없는데 다들 써 봤다고 하는 이유",
+          "link": "https://blog.naver.com/ocean_9502/224509140312",
+          "blogger": "오션로그",
+          "date": "2026-12-09"
         },
         {
-          "title": "“오지환한테만 달라지라고?” LG 염경엽, 지난해에도 했던 약속 또 ....",
-          "link": "https://blog.naver.com/sportshub_/224477291325",
-          "blogger": "크모스의 스포츠 ⚾️. BLAHBLAH",
-          "date": "2026-11-14"
+          "title": "클로드 Opus 5.6 정말 나왔을까? 사일런트 테스트 소문과 현역 모델 스....",
+          "link": "https://blog.naver.com/laeing_/224514553815",
+          "blogger": "개똥칩",
+          "date": "2026-12-13"
         },
         {
-          "title": "염경엽 감독은 정말 경질 되어야 하는가?(개인적인 의견 주의)",
-          "link": "https://blog.naver.com/papasview/224451453587",
-          "blogger": "읽고 쓰는 쌍둥이 아빠",
-          "date": "2026-10-23"
+          "title": "클로드 오푸스 5.6 벌써 일부 사용자가 쓰고 있다? 앤트로픽 11월 24일....",
+          "link": "https://blog.naver.com/jeremylee0213/224491211429",
+          "blogger": "소소하게 행복찾는 블로그",
+          "date": "2026-11-25"
         }
       ],
       "topNews": [
         {
-          "title": "\"4년 50억 베팅 어떻게 이겨\" 라이벌로 향한 우승 포수, 떠나는 날까지...",
-          "link": "https://www.sportschosun.com/baseball/2026-12-21/202612210100123810009371",
+          "title": "[AI 예측] 발표 없는 오퍼스 5.6, 연내 출시 59%…16%p 급등",
+          "link": "http://coinreaders.com/279757",
           "press": "",
-          "date": "2026-12-21"
+          "date": "2026-12-18"
         },
         {
-          "title": "'잠잠한 겨울' 보내던 두산, 하루에 FA 2명 영입",
-          "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296146&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+          "title": "\"해킹하랬더니 게임만 했다\"…AI도 게임 중독?",
+          "link": "http://www.digitalbizon.com/news/articleView.html?idxno=2344525",
           "press": "",
-          "date": "2026-12-21"
+          "date": "2026-12-17"
         },
         {
-          "title": "대체불가능 3780.2이닝 포수 놓쳤다, LG 우려한 사태 발생…비상체재 돌...",
-          "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026069",
+          "title": "AI Safety Results Vary by Up to 46 Percentage Points With Different Agent...",
+          "link": "https://econotimes.com/AI-Safety-Results-Vary-by-Up-to-46-Percentage-Points-With-Different-Agent-Harnesses-Study-Finds-1785588",
           "press": "",
-          "date": "2026-12-21"
+          "date": "2026-12-11"
         },
         {
-          "title": "김현수·홍창기 이어 박동원까지…LG, 두 번 우승 이끈 1·3·7번이 떠났...",
-          "link": "https://www.edaily.co.kr/News/Read?newsId=02909366645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "title": "'연임 성공' 진성원 우리카드 대표, \"'카드의정석2' 흥행 계속 간다\"",
+          "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=260713",
           "press": "",
-          "date": "2026-12-21"
+          "date": "2026-12-07"
         },
         {
-          "title": "‘역할 야구’ 한시 중단…염경엽 감독은 ‘LG 2027’ 캐스팅을 스프링...",
-          "link": "https://sports.khan.co.kr/article/202612211031003?pt=nv",
+          "title": "Carnegie Mellon Researchers Find Integrity Problems in 114 AI Research Pa...",
+          "link": "https://econotimes.com/Carnegie-Mellon-Researchers-Find-Integrity-Problems-in-114-AI-Research-Papers-1783095",
           "press": "",
-          "date": "2026-12-21"
+          "date": "2026-12-03"
         }
       ],
       "rank": 7
     },
     {
-      "keyword": "진중권",
+      "keyword": "유재석",
       "traffic": "200+",
-      "blogTotal": 97027,
-      "newsTotal": 81880,
-      "recentToday": 44,
+      "blogTotal": 624731,
+      "newsTotal": 656762,
+      "recentToday": 0,
       "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "김동춘 “고대생은 강남 부유층”…진중권 “2년 만에 부모 계급이 ....",
-          "link": "https://blog.naver.com/reveron/224524860798",
-          "blogger": "시사 큐레이션✅️",
-          "date": "2026-12-21"
+          "title": "유재석은 왜 35년 넘게 살아남았을까? 알고 보면 무서운 사람이다",
+          "link": "https://blog.naver.com/1001ggaa/224474849533",
+          "blogger": "일상의 기록",
+          "date": "2026-11-13"
         },
         {
-          "title": "진중권 고려대 시국선언 비판과 민주 삼청교육대 발언의 배경 살펴....",
-          "link": "https://blog.naver.com/yunsunge1/224524973836",
-          "blogger": "쏭이 님의 블로그",
-          "date": "2026-12-21"
+          "title": "유재석 나이·프로필·출연 프로그램｜2026년  15년 연속 1위",
+          "link": "https://blog.naver.com/start1015/224517553801",
+          "blogger": "데일리 픽 (Daily Pick)",
+          "date": "2026-12-15"
         },
         {
-          "title": "\"강남 부르주아 자녀라서?\" 대학가 시국선언 놓고 진중권·김동춘 충....",
-          "link": "https://blog.naver.com/jiwonlab/224524106435",
-          "blogger": "지원금랩",
-          "date": "2026-12-20"
+          "title": "15년 동안 단 한 번도 1위 안 뺏겼다…유재석 45.7%, 2위는 누구?",
+          "link": "https://blog.naver.com/yummyyummyminy/224517872598",
+          "blogger": "요미니",
+          "date": "2026-12-16"
         },
         {
-          "title": "진중권 교수 프로필 63세, 미학자에서 시사 논객까지 걸어온 길",
-          "link": "https://blog.naver.com/botong333/224505694691",
-          "blogger": "인물 Pick",
-          "date": "2026-12-07"
+          "title": "유재석 신체 변화 고백, 건강 이유와 녹화 취소 배경",
+          "link": "https://blog.naver.com/k9024246/224465505048",
+          "blogger": "잇픽 블로그",
+          "date": "2026-11-07"
         },
         {
-          "title": "진중권 “대학생이 우경화? 한준호 시켜 ‘민주 삼청교육대’ 운영....",
-          "link": "https://blog.naver.com/ktw8615/224522275079",
-          "blogger": "바람언덕",
-          "date": "2026-12-21"
+          "title": "유재석, 15년 연속 1위 대기록! 2026 올해의 예능인 TOP5 공개…2위는 누....",
+          "link": "https://blog.naver.com/c0923c/224517733317",
+          "blogger": "프라이드를 심고 키우는 농부",
+          "date": "2026-12-15"
         }
       ],
       "topNews": [
         {
-          "title": "대학가 공론장으로 떠오른 학생총회…총학 공백 속 ‘직접민주주의’ ...",
-          "link": "https://www.khan.co.kr/article/202612211759001",
+          "title": "매주 반찬 50만원어치 사 간 유재석…폐업 위기 가게 살린 미담",
+          "link": "https://www.fnnews.com/news/202612212108392048",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "[아주사설│기본·원칙·상식]학생이 권력을 비판하는 데 '선배'의 허락...",
-          "link": "https://www.ajunews.com/view/20261221152852626",
+          "title": "허경환, 데뷔 '20주년' 앞두고 인생 겹경사..제2의 전성기에 결혼·2세까...",
+          "link": "http://www.osen.co.kr/article/G1112925908",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "'12월 학생 항쟁' 가능성에 … 靑 \"굉장히 엄중하게 보고 있다\"",
-          "link": "https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150239.html",
+          "title": "폐업 위기 반찬가게서 매주 50만원어치 산 유재석, 그 많은 반찬은 어디...",
+          "link": "https://weekly.chosun.com/news/articleView.html?idxno=60952",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "진중권 \"고대생들이 강남 부르주아라 시국선언? 부들거림을 보고 뿜었다...",
-          "link": "https://www.insight.co.kr/news/586889",
+          "title": "윤경호, 새벽에 올린 장문의 손편지 무슨 일?..“밤새 뒤척여” [전문]",
+          "link": "http://www.osen.co.kr/article/G1112925949",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "진중권 \"고대생 시국선언이 강남 부르주아라서?…뿜었다\"",
-          "link": "https://www.edaily.co.kr/News/Read?newsId=02151686645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "title": "'예비 아빠' 허경환, 결혼 발표 후 첫 예능 '놀면 뭐하니?'…소감 전할까",
+          "link": "http://www.celuvmedia.com/article.php?aid=1797859285532956010",
           "press": "",
           "date": "2026-12-21"
         }
@@ -587,72 +587,72 @@
       "rank": 8
     },
     {
-      "keyword": "이종섭",
+      "keyword": "시장",
       "traffic": "200+",
-      "blogTotal": 28798,
-      "newsTotal": 88051,
-      "recentToday": 15,
-      "recentWeek": 35,
+      "blogTotal": 60887965,
+      "newsTotal": 41691101,
+      "recentToday": 0,
+      "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "“1심 무죄였는데 또 징역 5년?” 윤석열 이종섭 호주도피 항소심…....",
-          "link": "https://blog.naver.com/mys6745/224525263693",
-          "blogger": "브래드쇼",
-          "date": "2026-12-21"
+          "title": "남대문시장 주차 무료 | 공영 주차장부터 사설 민영 주차장까지 총....",
+          "link": "https://blog.naver.com/mellow47/224512486564",
+          "blogger": "누야의 꿀테크 라이프❤︎",
+          "date": "2026-12-11"
         },
         {
-          "title": "윤석열 항소심 또 징역 5년 구형, 1심은 왜 이종섭 호주대사 임명을 ....",
-          "link": "https://blog.naver.com/sportspot/224525325884",
-          "blogger": "정치를 말하다",
-          "date": "2026-12-21"
+          "title": "남대문시장 영업시간 상가마다 달라요, 일요일은 정기휴일",
+          "link": "https://blog.naver.com/manito47/224499529964",
+          "blogger": "터덜터덜",
+          "date": "2026-12-01"
         },
         {
-          "title": "윤석열 1심 무죄에 특검 또 징역 5년 구형…이종섭 호주대사 임명, ....",
-          "link": "https://blog.naver.com/malrang1024/224525292286",
-          "blogger": "모리의 팩트레이더 | 시사·정치 인사이트",
-          "date": "2026-12-21"
+          "title": "제주도 여행 필수 코스 동문시장 귤 기념품 수산시장 총정리",
+          "link": "https://blog.naver.com/sunnydayday_/224498631041",
+          "blogger": "손해보기 싫은 써니의 세계여행",
+          "date": "2026-11-30"
         },
         {
-          "title": "윤석열 이종섭 호주 도피 2심 구형 징역 5년…1심 전원 무죄 뒤 특검....",
-          "link": "https://blog.naver.com/umg0942/224525216101",
-          "blogger": "물음표의 이슈브리핑",
-          "date": "2026-12-21"
+          "title": "고민 끝! 대구 서문시장야시장 내돈내산 먹거리 Best 4",
+          "link": "https://blog.naver.com/vnvnfn91/224511499178",
+          "blogger": "어디로 여행가나연✈️",
+          "date": "2026-12-10"
         },
         {
-          "title": "윤석열 2심 징역 5년 구형, 이종섭 호주대사 임명 의혹과 1심 판결은?",
-          "link": "https://blog.naver.com/kkojipissue/224525170496",
-          "blogger": "꼬집이슈",
-          "date": "2026-12-21"
+          "title": "군산 수산시장·전통시장 먹거리 TOP 12, 박대·대방어·휴무일 비교",
+          "link": "https://blog.naver.com/gunsantravel/224472667517",
+          "blogger": "군산여행",
+          "date": "2026-11-11"
         }
       ],
       "topNews": [
         {
-          "title": "'이종섭 호주대사 임명' 윤석열 2심도 징역 5년 구형…\"인사 아닌 도피...",
-          "link": "https://news.tf.co.kr/read/life/2403968.htm",
+          "title": "美 웨이모부터 中 바이두까지…K타이어, '새 먹거리' 로보택시 시장 공...",
+          "link": "https://www.newsis.com/view/NISX20261221_0003917854",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "특검, '이종섭 호주 도피' 尹 항소심서 징역 5년 구형",
-          "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199952",
+          "title": "김민재(30세, 맨체스터 유나이티드) EPL 빅클럽 관심, 이유 있었다...獨...",
+          "link": "https://www.sportschosun.com/football/2026-12-22/202612220100125870009476",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "이종섭 호주대사 임명 의혹 윤석열…특검, 항소심서 징역 5년 구형",
-          "link": "https://www.gokorea.kr/news/articleView.html?idxno=890029",
+          "title": "한은 \"2027년 美 물가 둔화, 연준 목표치 상회…1분기 두 차례 금리 인상...",
+          "link": "https://www.goodnews1.com/news/articleView.html?idxno=467813",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "창녕교육지원청 '늘봄창녕 따숨' 학예발표회 개최",
-          "link": "http://www.gndomin.com/news/articleView.html?idxno=501899",
+          "title": "추경호 대구시장 “돔구장 유치 마지막까지 총력 다해야”",
+          "link": "https://biz.heraldcorp.com/article/10976558?ref=naver",
           "press": "",
           "date": "2026-12-21"
         },
         {
-          "title": "'이종섭 해외도피' 윤석열 \"전형적인 정치 수사·소추권 남용\"(종합)",
-          "link": "https://www.news1.kr/society/court-prosecution/6394280",
+          "title": "김재국 의원, “과학고 부지보다 심각한 이천시의 불통 행정”",
+          "link": "https://www.sentv.co.kr/article/view/sentv202612210229",
           "press": "",
           "date": "2026-12-21"
         }
@@ -660,15 +660,76 @@
       "rank": 9
     },
     {
-      "keyword": "앤트로픽",
-      "traffic": "5000+",
-      "blogTotal": 0,
-      "newsTotal": 0,
+      "keyword": "대한민국",
+      "traffic": "500+",
+      "blogTotal": 19433060,
+      "newsTotal": 10915351,
       "recentToday": 0,
-      "recentWeek": 0,
-      "topBlogs": [],
-      "topNews": [],
-      "error": "HTTP 429 https://openapi.naver.com/v1/search/blog.json?query=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD&display=5&sort=sim",
+      "recentWeek": 100,
+      "topBlogs": [
+        {
+          "title": "대한민국 군인·경찰·소방 계급 순위 총정리｜육군·해군·공군·해....",
+          "link": "https://blog.naver.com/9onnabefine/224521118651",
+          "blogger": "9onnabefine의 기록",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "드라마 <문무>로 알아보는 대한민국 국호의 유래!",
+          "link": "https://blog.naver.com/kheritage/224521848847",
+          "blogger": "국가유산 즐거움이 되다, 국가유산진흥원",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "혼자 사는 대한민국 사람들, 1년에 얼마나 벌고 있을까?",
+          "link": "https://blog.naver.com/kusi1004/224521481607",
+          "blogger": "딸을 위한 경제다이어리",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "대한민국 중산층 기준은 얼마일까? 2026년 소득·연봉·자산·순자산 ....",
+          "link": "https://blog.naver.com/saver35/224515783708",
+          "blogger": "나른한 오후",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "전쟁의 폐허에서 다시 일어서다 – 대한민국의 재건과 경제발전의 ....",
+          "link": "https://blog.naver.com/burunch/224513630583",
+          "blogger": "\"철인왕후의 부란치 burunch\"",
+          "date": "2026-12-12"
+        }
+      ],
+      "topNews": [
+        {
+          "title": "청송군, 서울 온기마켓서 청송사과 우수성 알려…수도권 판촉 확대",
+          "link": "https://biz.heraldcorp.com/article/10976556?ref=naver",
+          "press": "",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "경북도, 2030 농업대전환 선포…공동영농으로 소득 2배 추진",
+          "link": "https://biz.heraldcorp.com/article/10976554?ref=naver",
+          "press": "",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "[오피셜] 韓 축구 희망 떴다! FC서울이 키운 2009년생 멀티 플레이어 정...",
+          "link": "https://www.goal.com/kr/뉴스/a/blt92c8ce999a8d562f",
+          "press": "",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "[김대호 진단] 경제성적표 세계 2위... 이코노미스트",
+          "link": "https://www.g-enews.com/view.php?ud=202612211529201950906806b77b_1",
+          "press": "",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "\"먼저 그 나라를 이해해야\" 韓 역사상 이런 감독 있었나...모레노 감독,...",
+          "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553802575",
+          "press": "",
+          "date": "2026-12-21"
+        }
+      ],
       "rank": 10
     }
   ]
