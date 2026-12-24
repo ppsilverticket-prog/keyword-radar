@@ -1,15 +1,21 @@
 {
-  "updatedAt": "2026-12-24T16:43:10.925Z",
+  "updatedAt": "2026-12-24T21:49:30.469Z",
   "source": "live",
   "keywords": [
     {
       "keyword": "유럽 중앙은행",
       "traffic": "500+",
-      "blogTotal": 475902,
+      "blogTotal": 475908,
       "newsTotal": 243197,
-      "recentToday": 85,
+      "recentToday": 69,
       "recentWeek": 100,
       "topBlogs": [
+        {
+          "title": "유럽중앙은행 위치와 총재부터 현금 보관 권고까지, ECB 기준금리 이....",
+          "link": "https://blog.naver.com/efficient1ee/224529989939",
+          "blogger": "Anything",
+          "date": "2026-12-25"
+        },
         {
           "title": "“집에 현금 꼭 챙겨두세요” 유럽중앙은행의 섬뜩한 경고…AI 해킹....",
           "link": "https://blog.naver.com/popping11/224528894903",
@@ -17,21 +23,9 @@
           "date": "2026-12-24"
         },
         {
-          "title": "\"은행 장애에 대비해 현금을 챙겨라\" — 유럽중앙은행(ECB) 경고, 한....",
-          "link": "https://blog.naver.com/nacfchj/224525952568",
-          "blogger": "미래와나무의 AI·보안·일상 노트",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "유럽중앙은행 감독위원의 경고, 은행 사이버 공격에 현금을 준비하....",
-          "link": "https://blog.naver.com/newsattack/224525972775",
-          "blogger": "NewsAttack님의 블로그",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "[긴급경고] AI, 은행을 공격하다… \"현금 챙겨라\" 유럽중앙은행이 경....",
-          "link": "https://blog.naver.com/skchpk/224527051925",
-          "blogger": "알아두면 돈 되는 실전노트",
+          "title": "유럽중앙은행 해킹 경고, 2026년 12월 우리 집 비상금·계좌 점검 6가....",
+          "link": "https://blog.naver.com/puppyncat_beauty/224526860579",
+          "blogger": "핫폭스 트렌드 연구소",
           "date": "2026-12-22"
         },
         {
@@ -39,6 +33,12 @@
           "link": "https://blog.naver.com/graceofmidlife/224528817512",
           "blogger": "50+의 품격",
           "date": "2026-12-24"
+        },
+        {
+          "title": "재앙이 몰려온다! \"비상용 현금 챙겨두세요\" 유럽중앙은행이 현금 ....",
+          "link": "https://blog.naver.com/katalinas197/224527619709",
+          "blogger": "katalinas197님의 블로그",
+          "date": "2026-12-23"
         }
       ],
       "topNews": [
@@ -76,11 +76,230 @@
       "rank": 1
     },
     {
+      "keyword": "피파",
+      "traffic": "2000+",
+      "blogTotal": 408795,
+      "newsTotal": 110069,
+      "recentToday": 63,
+      "recentWeek": 100,
+      "topBlogs": [
+        {
+          "title": "피파 감독모드 프로그램 무료 설치 전 확인, Windows 10·11 64비트 조건 ....",
+          "link": "https://blog.naver.com/sncakzpxld4/224514696323",
+          "blogger": "sncakzpxld4님의블로그",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "피파 감독모드 프로그램 쌀먹 이용 기간 받기, 웹 미션 확인 순서",
+          "link": "https://blog.naver.com/sncptns/224516219264",
+          "blogger": "블로그이웃방문자늘리기",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "피파온라인2 bgm(추억)",
+          "link": "https://blog.naver.com/goanse15/224432247071",
+          "blogger": "북한워킹홀리데이",
+          "date": "2026-10-05"
+        },
+        {
+          "title": "추억의 피파온라인3, 출시부터 서비스 종료까지 우리가 기억하는 6....",
+          "link": "https://blog.naver.com/gathandbosungsung/224511858591",
+          "blogger": "갯핸보숭",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "어미의 등 피부속을 뚫고 새끼가 태어난다! 피파개구리 어미의 생명....",
+          "link": "https://blog.naver.com/ss1109s/224437174486",
+          "blogger": "쥬라기 정글",
+          "date": "2026-10-10"
+        }
+      ],
+      "topNews": [
+        {
+          "title": "FC온라인, 서비스 종료 우려에 운영진까지 나섰으나... 차가운 시선은 ...",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200731",
+          "press": "",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "뉴나가 알려주는 겨울철 카시트 안전 사용법",
+          "link": "https://sports.khan.co.kr/article/202612232349003?pt=nv",
+          "press": "",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "강아지 친구들 태우러 스쿨버스 모는 주인... 맨 뒷자리 '지정석' 주인의...",
+          "link": "https://www.insight.co.kr/news/587304",
+          "press": "",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "러시아, AFC 가입 현실화?…정부 차원서 적극 추진",
+          "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261223010009906",
+          "press": "",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "[단독]넥슨-EA, 'FC온라인' 배급계약 2028년 연말까지 연장...10년간 서비...",
+          "link": "https://news.mtn.co.kr/article/2026122311170961259",
+          "press": "",
+          "date": "2026-12-23"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "keyword": "roblox",
+      "traffic": "100+",
+      "blogTotal": 24828,
+      "newsTotal": 3895,
+      "recentToday": 32,
+      "recentWeek": 100,
+      "topBlogs": [
+        {
+          "title": "로블록스(Roblox)란 무엇인가? 인기 비결부터 수익 구조, 미래 전망까....",
+          "link": "https://blog.naver.com/kjtaz2004/224525035170",
+          "blogger": "인사이트 노트",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "로블록스(ROBLOX) 완벽 정리! 전 세계 어린이와 어른이 열광하는 게임,....",
+          "link": "https://blog.naver.com/jjuniking/224527309377",
+          "blogger": "쭈니킹",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Roblox Studio AI 음성 생성 공개",
+          "link": "https://blog.naver.com/jamot8388/224451989642",
+          "blogger": "테크플레이로그",
+          "date": "2026-10-24"
+        },
+        {
+          "title": "Roblox 2026년 3분기 실적발표 컨퍼런스콜 전문 번역 26.10.30",
+          "link": "https://blog.naver.com/heystudent/224507770669",
+          "blogger": "어이학생의 투자특별부록",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "로블록스(Roblox)란 무엇일까? 초보자를 위한 게임 소개부터 플레이 ....",
+          "link": "https://blog.naver.com/theone6507/224521186120",
+          "blogger": "일단 올리고 보는 기록",
+          "date": "2026-12-18"
+        }
+      ],
+      "topNews": [
+        {
+          "title": "[뉴비로그] \"산타 할아버지, 로벅스 주세요\" 어른 뉴비의 로블록스 체험...",
+          "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248957",
+          "press": "",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "로블록스는 안전한 놀이터?…美정부 \"부모 속였다\" 제소",
+          "link": "https://www.thescoop.co.kr/news/articleView.html?idxno=312754",
+          "press": "",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "음악·게임 결합한 K팝 프로젝트 '무지개여자예술학원', 대체 뭐길래",
+          "link": "https://www.mydaily.co.kr/page/view/2026122310144619635",
+          "press": "",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "음악·게임 결합한 K팝 프로젝트 '무여예' 출범..\"참여형 IP로 발전시킬...",
+          "link": "http://www.osen.co.kr/article/G1112926449",
+          "press": "",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "무지개여자예술학원, 밴드와 로블록스 결합한 K팝 프로젝트 출범",
+          "link": "https://www.slist.kr/news/articleView.html?idxno=791826",
+          "press": "",
+          "date": "2026-12-22"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "keyword": "엘레나 리바키나",
+      "traffic": "100+",
+      "blogTotal": 4098,
+      "newsTotal": 2793,
+      "recentToday": 32,
+      "recentWeek": 100,
+      "topBlogs": [
+        {
+          "title": "2026 WTA 투어 어워드 수상자 총정리: 엘레나 리바키나 생애 첫 '올해....",
+          "link": "https://blog.naver.com/jw4932/224516435074",
+          "blogger": "Sports Blog",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "[프로필/커리어] 호주 오픈·US 오픈 석권! 연말 세계 1위 엘레나 리바....",
+          "link": "https://blog.naver.com/kjw9406/224528324889",
+          "blogger": "JMV위키(JMV WIKI)",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "엘레나 리바키나 내한 더 식스 일정, 사발렌카·시비옹테크 대진과 ....",
+          "link": "https://blog.naver.com/phy4829/224529761005",
+          "blogger": "차니의 이모조모~",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "엘레나 리바키나 더 식스 첫 경기 26일, 상대는 누구?",
+          "link": "https://blog.naver.com/aqaqaq222/224529622693",
+          "blogger": "까치가 물어온 오늘",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "[테니스 선수] 엘레나 리바키나, 생애 첫 WTA 올해의 선수…숫자로 본....",
+          "link": "https://blog.naver.com/joonnis_kim/224522911533",
+          "blogger": "JOONNIS KIM",
+          "date": "2026-12-19"
+        }
+      ],
+      "topNews": [
+        {
+          "title": "시비옹테크, 빡빡한 WTA 투어에 소신 발언 \"선택과 집중 필요\"",
+          "link": "https://www.news1.kr/sports/general-sport/6398422",
+          "press": "",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "리바키나부터 사발렌카까지… 세계 테니스 스타 6명, 국내 코트 달군다",
+          "link": "https://www.sportsworldi.com/newsView/20261225500385",
+          "press": "",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "성탄절에 여자 테니스 별 쏟아진다",
+          "link": "https://www.seoul.co.kr/news/sport/tennis/2026/12/25/20261225034004?wlog_tag3=naver",
+          "press": "",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "여자 테니스 최강자들 한국에… 설레는 크리스마스",
+          "link": "https://www.chosun.com/international/international_general/2026/12/25/CVHWTY4MNNBFFONKMYDSAPNKTY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "press": "",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "[더 식스] 안드레예바, \"매년 성장할 수 있는 비결은 테니스 향한 사랑...",
+          "link": "https://swtvnews.com/news/newsview.php?ncode=1065594772764340",
+          "press": "",
+          "date": "2026-12-24"
+        }
+      ],
+      "rank": 4
+    },
+    {
       "keyword": "서장훈",
       "traffic": "2000+",
-      "blogTotal": 168565,
-      "newsTotal": 234666,
-      "recentToday": 75,
+      "blogTotal": 168600,
+      "newsTotal": 234669,
+      "recentToday": 32,
       "recentWeek": 100,
       "topBlogs": [
         {
@@ -116,6 +335,24 @@
       ],
       "topNews": [
         {
+          "title": "\"아내 때문에 상간녀 연락 안 돼\"…규칙 부부 남편, 산후조리원서 엉엉...",
+          "link": "https://www.tenasia.co.kr/article/2026122415504",
+          "press": "",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "이동건 \"수치심 느낄 것\"…경차 무시에 '충격' [RE:TV]",
+          "link": "https://www.news1.kr/entertain/broadcast-tv/6398449",
+          "press": "",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "'이숙캠' 규칙부부 아내, 빚내서 어학연수·유럽 여행…\"자기반성 했다...",
+          "link": "http://www.tvdaily.co.kr/read.php3?aid=17982099001814729019",
+          "press": "",
+          "date": "2026-12-24"
+        },
+        {
           "title": "이찬원과 함께한 가장 찬란한 연말… 2026 '찬스 감사제', 감동과 환희로...",
           "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309008",
           "press": "",
@@ -126,107 +363,162 @@
           "link": "https://mhnse.com/news/articleView.html?idxno=1750480",
           "press": "",
           "date": "2026-12-24"
-        },
-        {
-          "title": "“너 때문에 내연녀랑 연락 끊겼다” 출산한 아내 앞 엉엉 운 남편…‘...",
-          "link": "https://sports.khan.co.kr/article/202612250000003?pt=nv",
-          "press": "",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "'규칙 부부' 남편, 상간녀에 \"너랑 결혼하고 싶어\"…아내 임신 중 외도 ...",
-          "link": "https://www.tenasia.co.kr/article/2026122415424",
-          "press": "",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "\"망치 들고 세면대 부쉈다\"…'이혼숙려캠프' 서장훈, 규칙 부부 남편 행...",
-          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16308970",
-          "press": "",
-          "date": "2026-12-24"
         }
       ],
-      "rank": 2
+      "rank": 5
     },
     {
-      "keyword": "이상민",
-      "traffic": "10000+",
-      "blogTotal": 293552,
-      "newsTotal": 588222,
-      "recentToday": 73,
+      "keyword": "에어버스 a321neo",
+      "traffic": "100+",
+      "blogTotal": 20660,
+      "newsTotal": 4244,
+      "recentToday": 22,
       "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "“69억 빚을 갚고 20년 만에 재혼까지” 인생 역전에 성공한 이상민 ....",
-          "link": "https://blog.naver.com/dbsdkfk77/224522158865",
-          "blogger": "하모니",
-          "date": "2026-12-18"
+          "title": "에어버스 A321neo는 왜 Tail Strike에 취약할까?…동체 길이와 착륙장치, ....",
+          "link": "https://blog.naver.com/fltops/224503550360",
+          "blogger": "Aerodynamics, Propulsion & Flight",
+          "date": "2026-12-05"
         },
         {
-          "title": "이혼 21년 만의 40억 빚 공방, 이혜영이 이상민 사과 받아들인 이유",
-          "link": "https://blog.naver.com/hyunjae503/224520166374",
-          "blogger": "부를이루다",
-          "date": "2026-12-17"
+          "title": "보잉 737 MAX vs 에어버스 A321neo: 비행기 연비(MPG) 승자는? (승객 1인당 ....",
+          "link": "https://blog.naver.com/aviationtechlab/224459255212",
+          "blogger": "Aviation Tech & Travel",
+          "date": "2026-10-30"
         },
         {
-          "title": "이상민 이혜영 40억 빚 공방 2차 입장문 전문 요약 진실 공방 전말 총....",
-          "link": "https://blog.naver.com/eskybull/224521798696",
-          "blogger": "수수께끼",
-          "date": "2026-12-18"
+          "title": "에어부산 에어버스 A321neo BX537 BX538 좌석 추천 탑승 후기",
+          "link": "https://blog.naver.com/happydaylog/224500127050",
+          "blogger": "우리동네이야기",
+          "date": "2026-12-02"
         },
         {
-          "title": "이상민 이혜영 40억 빚 진실공방, 두 사람의 주장이 엇갈리는 이유 (+....",
-          "link": "https://blog.naver.com/daeview_7350/224521594795",
-          "blogger": "삶의 정보, 다독거림",
-          "date": "2026-12-18"
+          "title": "제주 갈 때 타면 좌석이 다르다? 진에어에 새로 들어온 '이 비행기'",
+          "link": "https://blog.naver.com/hinguwiki/224511156224",
+          "blogger": "힝구위키",
+          "date": "2026-12-10"
         },
         {
-          "title": "이상민 이혜영 40억 채무 공방 총정리｜2006년 고소 사건 당시 이상민....",
-          "link": "https://blog.naver.com/lollipang8/224517969847",
-          "blogger": "ISSUE LOG",
-          "date": "2026-12-16"
+          "title": "진에어 에어버스 A321네오 도입 일정, 투입 노선, 스타링크 와이파이 ....",
+          "link": "https://blog.naver.com/bommbomm-/224510500938",
+          "blogger": "bommbomm-님의 블로그",
+          "date": "2026-12-10"
         }
       ],
       "topNews": [
         {
-          "title": "이상민 \"이혜영 빚 40억 대위변제 주장 사실 아냐\"",
-          "link": "https://enter.etoday.co.kr/news/view/307146",
+          "title": "[여행한컷] 대한항공, 인천~히로시마 직항 노선 신규 취항外",
+          "link": "https://news.dealsitetv.com/articles/180497",
           "press": "",
           "date": "2026-12-24"
         },
         {
-          "title": "\"날 산타라고 불러달라\" X-마스 앞두고 선수단에 선물 증정→KCC 짜릿한...",
-          "link": "https://www.xportsnews.com/article/2232080",
+          "title": "“디저트도 아닌데 유행인가”…항공업계가 꽂혔다는 비행기 뭐길래",
+          "link": "https://www.mk.co.kr/article/12242392",
           "press": "",
           "date": "2026-12-24"
         },
         {
-          "title": "이상민·이혜영 공방, 법조계 \"20년 전 합의 끝난 사안…재거론 이례적...",
-          "link": "https://www.newsis.com/view/NISX20261224_0003922318",
+          "title": "대한항공, 히로시마 매일 운항 시작…2만9675원 약보합",
+          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247797",
           "press": "",
           "date": "2026-12-24"
         },
         {
-          "title": "이상민 “채권자들 직접 만났다…이혜영이 40억 대신 갚았다는 주장 사...",
-          "link": "https://www.seoul.co.kr/news/life/2026/12/24/20261224500348?wlog_tag3=naver",
+          "title": "대한항공, 인천~히로시마 직항 주 7회 운항...일본 지방 노선 확대",
+          "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143041",
           "press": "",
           "date": "2026-12-24"
         },
         {
-          "title": "[포토] 선수들에게 지시하는 KCC 이상민 감독",
-          "link": "https://m.sports.naver.com/basketball/article/065/0000306759",
+          "title": "대한항공, 히로시마 신규 취항 기념 행사 열어",
+          "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030201",
           "press": "",
           "date": "2026-12-24"
         }
       ],
-      "rank": 3
+      "rank": 6
+    },
+    {
+      "keyword": "천천히 강렬하게 파트3",
+      "traffic": "100+",
+      "blogTotal": 21934,
+      "newsTotal": 1203,
+      "recentToday": 12,
+      "recentWeek": 100,
+      "topBlogs": [
+        {
+          "title": "천천히 강렬하게 파트3 공개시간, 10억 세트와 옛 명동의 차이는?",
+          "link": "https://blog.naver.com/tipnote1/224527766693",
+          "blogger": "생활노트",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "천천히 강렬하게 파트3 공개일·예고편 줄거리 총정리 (16~22화 부제·....",
+          "link": "https://blog.naver.com/latte2513/224527051809",
+          "blogger": "latte2513님의 블로그",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "천천히 강렬하게 파트3 공개일· 공개시간｜16~22화와 앞선 파트 복습",
+          "link": "https://blog.naver.com/theannex/224529350832",
+          "blogger": "별당",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "천천히 강렬하게 파트3 몇시? 25일 오후 5시..제목 7개로 본 결말 떡밥",
+          "link": "https://blog.naver.com/bluestara17/224527397887",
+          "blogger": "오늘의 한장면",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "천천히 강렬하게 파트3 결말 단서, 1화 1위 가수는 민희가 아닌 현영....",
+          "link": "https://blog.naver.com/raknomad/224526525604",
+          "blogger": "스쿱스타 | 연예 이슈 전문",
+          "date": "2026-12-22"
+        }
+      ],
+      "topNews": [
+        {
+          "title": "드디어 오늘 결말 뜬다…800억 쏟더니 1위 휩쓴 넷플릭스 ‘한국 드라마...",
+          "link": "https://www.wikitree.co.kr/articles/1185488",
+          "press": "",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "송혜교·공유 보려면 사흘도 모자란데…황정민까지 떴다, 크리스마스 넷...",
+          "link": "https://www.tenasia.co.kr/article/2026122408724",
+          "press": "",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "송혜교·공유→ 한효주·공명 ♥로맨스까지…크리스마스 OTT 뭐 볼까?",
+          "link": "http://www.atstar1.com/news/articleView.html?idxno=6042349",
+          "press": "",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "천천히 강렬하게 파트3 공개시간·몇부작",
+          "link": "https://www.wikitree.co.kr/articles/1185281",
+          "press": "",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "천천히 강렬하게 공개시간…줄거리·몇부작?",
+          "link": "https://www.bntnews.co.kr/article/view/bnt202612230259",
+          "press": "",
+          "date": "2026-12-24"
+        }
+      ],
+      "rank": 7
     },
     {
       "keyword": "중소벤처기업진흥공단",
       "traffic": "100+",
-      "blogTotal": 431392,
+      "blogTotal": 431441,
       "newsTotal": 199195,
-      "recentToday": 69,
+      "recentToday": 11,
       "recentWeek": 100,
       "topBlogs": [
         {
@@ -292,87 +584,14 @@
           "date": "2026-12-24"
         }
       ],
-      "rank": 4
-    },
-    {
-      "keyword": "천천히 강렬하게 파트3",
-      "traffic": "100+",
-      "blogTotal": 21883,
-      "newsTotal": 1199,
-      "recentToday": 64,
-      "recentWeek": 100,
-      "topBlogs": [
-        {
-          "title": "천천히 강렬하게 파트3 공개시간, 10억 세트와 옛 명동의 차이는?",
-          "link": "https://blog.naver.com/tipnote1/224527766693",
-          "blogger": "생활노트",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "천천히 강렬하게 파트3 공개일· 공개시간｜16~22화와 앞선 파트 복습",
-          "link": "https://blog.naver.com/theannex/224529350832",
-          "blogger": "별당",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "천천히 강렬하게 파트3 몇시? 25일 오후 5시..제목 7개로 본 결말 떡밥",
-          "link": "https://blog.naver.com/bluestara17/224527397887",
-          "blogger": "오늘의 한장면",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "천천히 강렬하게 파트3 공개시간 22부작 결말 정주행 총정리｜12월 25....",
-          "link": "https://blog.naver.com/hy1923_/224527667147",
-          "blogger": "하랑노트",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "유치장까지 간다고? 천천히 강렬하게 파트3 공개일, 예고 총정리",
-          "link": "https://blog.naver.com/issuepik/224526325968",
-          "blogger": "이슈픽",
-          "date": "2026-12-24"
-        }
-      ],
-      "topNews": [
-        {
-          "title": "천천히 강렬하게 공개시간…줄거리·몇부작?",
-          "link": "https://www.bntnews.co.kr/article/view/bnt202612230259",
-          "press": "",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "크로스2, 공개시간 몇시?",
-          "link": "https://www.bntnews.co.kr/article/view/bnt202612240338",
-          "press": "",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "천천히 강렬하게 파트3…공개시간 몇시?",
-          "link": "https://www.bntnews.co.kr/article/view/bnt202612240341",
-          "press": "",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "차승원, 김설현 두둔 \"'천천히 강렬하게' 최대 수혜자 될 것\" (편스토랑...",
-          "link": "http://www.tvdaily.co.kr/read.php3?aid=17981162191814726019",
-          "press": "",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "차승원, '연기력 논란' 설현 감쌌다…\"이번 작품 최대 수혜자 될 것\" ('편...",
-          "link": "https://www.tvreport.co.kr/broadcast/article/1101179/",
-          "press": "",
-          "date": "2026-12-24"
-        }
-      ],
-      "rank": 5
+      "rank": 8
     },
     {
       "keyword": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
       "traffic": "500+",
-      "blogTotal": 1566390,
+      "blogTotal": 1566522,
       "newsTotal": 63,
-      "recentToday": 36,
+      "recentToday": 0,
       "recentWeek": 100,
       "topBlogs": [
         {
@@ -438,94 +657,21 @@
           "date": "2026-12-24"
         }
       ],
-      "rank": 6
-    },
-    {
-      "keyword": "에어버스 a321neo",
-      "traffic": "100+",
-      "blogTotal": 20657,
-      "newsTotal": 4244,
-      "recentToday": 22,
-      "recentWeek": 100,
-      "topBlogs": [
-        {
-          "title": "에어버스 A321neo는 왜 Tail Strike에 취약할까?…동체 길이와 착륙장치, ....",
-          "link": "https://blog.naver.com/fltops/224503550360",
-          "blogger": "Aerodynamics, Propulsion & Flight",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "보잉 737 MAX vs 에어버스 A321neo: 비행기 연비(MPG) 승자는? (승객 1인당 ....",
-          "link": "https://blog.naver.com/aviationtechlab/224459255212",
-          "blogger": "Aviation Tech & Travel",
-          "date": "2026-10-30"
-        },
-        {
-          "title": "에어부산 에어버스 A321neo BX537 BX538 좌석 추천 탑승 후기",
-          "link": "https://blog.naver.com/happydaylog/224500127050",
-          "blogger": "우리동네이야기",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "진에어 에어버스 A321네오 도입 일정, 투입 노선, 스타링크 와이파이 ....",
-          "link": "https://blog.naver.com/bommbomm-/224510500938",
-          "blogger": "bommbomm-님의 블로그",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "제주 갈 때 타면 좌석이 다르다? 진에어에 새로 들어온 '이 비행기'",
-          "link": "https://blog.naver.com/hinguwiki/224511156224",
-          "blogger": "힝구위키",
-          "date": "2026-12-10"
-        }
-      ],
-      "topNews": [
-        {
-          "title": "[여행한컷] 대한항공, 인천~히로시마 직항 노선 신규 취항外",
-          "link": "https://news.dealsitetv.com/articles/180497",
-          "press": "",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "“디저트도 아닌데 유행인가”…항공업계가 꽂혔다는 비행기 뭐길래",
-          "link": "https://www.mk.co.kr/article/12242392",
-          "press": "",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "대한항공, 히로시마 매일 운항 시작…2만9675원 약보합",
-          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247797",
-          "press": "",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "대한항공, 인천~히로시마 직항 주 7회 운항...일본 지방 노선 확대",
-          "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143041",
-          "press": "",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "대한항공, 히로시마 신규 취항 기념 행사 열어",
-          "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030201",
-          "press": "",
-          "date": "2026-12-24"
-        }
-      ],
-      "rank": 7
+      "rank": 9
     },
     {
       "keyword": "소방",
       "traffic": "100+",
-      "blogTotal": 4086116,
-      "newsTotal": 4367353,
+      "blogTotal": 4086316,
+      "newsTotal": 4367374,
       "recentToday": 0,
       "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "[소방상식] 소방시설공사업법 총정리: 공사업 등록·기술인력·공사 ....",
-          "link": "https://blog.naver.com/kimpapa-/224523237661",
+          "title": "[소방상식] 소방시설 설치 면제 및 특례 총정리: 설비별 면제 조건부....",
+          "link": "https://blog.naver.com/kimpapa-/224527052366",
           "blogger": "광주 전남 소방하는 김파파의 생활꿀팁",
-          "date": "2026-12-19"
+          "date": "2026-12-22"
         },
         {
           "title": "국내 최초 소방전문병원 '국립소방병원' 정식 개원··· 화상·정신....",
@@ -546,186 +692,40 @@
           "date": "2026-12-19"
         },
         {
-          "title": "소방시설 내진설계 기준",
-          "link": "https://blog.naver.com/cdy91119/224515352158",
-          "blogger": "㈜대영소방",
-          "date": "2026-12-17"
+          "title": "2027 소방설비기사 원서접수｜처음이라면 응시자격부터 확인하세요",
+          "link": "https://blog.naver.com/useful-story7/224526908559",
+          "blogger": "늦지 않은 도전",
+          "date": "2026-12-22"
         }
       ],
       "topNews": [
         {
-          "title": "산불 막은 김민-사패산 영웅… 제야의 종 울린다",
-          "link": "https://www.donga.com/news/People/article/all/20261224/135264895/2",
+          "title": "[공식] '나혼산'으로 뜨더니 제대로 일냈다…산불 진화한 김민, 제야의...",
+          "link": "https://www.tenasia.co.kr/article/2026122407324",
           "press": "",
           "date": "2026-12-24"
         },
         {
-          "title": "광주 용전교차로 인근에서 추돌 사고...5명 부상",
-          "link": "https://www.ytn.co.kr/_ln/0115_202612250131302350",
+          "title": "지역 어린이 위한 성탄 나눔",
+          "link": "https://www.koreatimes.com/article/11636757?utm_source=naver",
           "press": "",
           "date": "2026-12-24"
         },
         {
-          "title": "강원 원주 도로서 음주운전 차량에 교통사고…1명 사망",
-          "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748045&ref=A",
+          "title": "당진 우드펠릿 제조업체서 불…창고 1동 전소·인명피해 없어",
+          "link": "https://www.mk.co.kr/article/12242693",
           "press": "",
           "date": "2026-12-24"
         },
         {
-          "title": "추미애 경기도정 첫 6개월… 재정 틀 바꾸고 미래산업·민생에 승부수",
-          "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297311&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+          "title": "여야 탄핵 대치에 '일몰 법안' 폐기 비상",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909364&plink=ORI&cooper=NAVER",
           "press": "",
           "date": "2026-12-24"
         },
         {
-          "title": "행안부, 명동 관광특구 현장 안전관리…인파밀집·교통 대책 확인",
-          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3792812",
-          "press": "",
-          "date": "2026-12-24"
-        }
-      ],
-      "rank": 8
-    },
-    {
-      "keyword": "나홀로집에2",
-      "traffic": "200+",
-      "blogTotal": 4243116,
-      "newsTotal": 6179,
-      "recentToday": 0,
-      "recentWeek": 100,
-      "topBlogs": [
-        {
-          "title": "나 홀로 집에 2, 케빈에게 비둘기 장식을 꼭 두 개 준 이유",
-          "link": "https://blog.naver.com/moviepick_night/224529669009",
-          "blogger": "영화 고르는 밤",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "나 홀로 집에 2 리뷰｜크리스마스 영화 추천, 록펠러 센터 트리",
-          "link": "https://blog.naver.com/kongsim_1216/224528400418",
-          "blogger": "리뷰콩",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Playlist : 음악과 함께 떠나는 뉴욕의 크리스마스, 영화 ‘나 홀로 집....",
-          "link": "https://blog.naver.com/alone36/224522849175",
-          "blogger": "내 삶의 최고의 날을 위해",
-          "date": "2026-12-20"
-        },
-        {
-          "title": "영화로 배우는 영어 | 나 홀로 집에 2 《Home Alone 2: Lost in New York》(1992....",
-          "link": "https://blog.naver.com/susuhandays/224478211346",
-          "blogger": "수수한 나날",
-          "date": "2026-11-15"
-        },
-        {
-          "title": "나 홀로 집에 2 OST, 크리스마스가 되면 생각나는 팝송 – Darlene Love, A....",
-          "link": "https://blog.naver.com/et0627/224492269566",
-          "blogger": "I Love 80's",
-          "date": "2026-11-26"
-        }
-      ],
-      "topNews": [
-        {
-          "title": "또 '나 홀로 집에'·'러브 액츄얼리'...\"크리스마스니까\"",
-          "link": "https://www.ytn.co.kr/_ln/0106_202612250048139390",
-          "press": "",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "크리스마스에 뭐 볼까… 2027 특선영화 채널별 편성 정리",
-          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200809",
-          "press": "",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "\"크리스마스, OTT 정주행 해볼까\" 연말 신작·추천작 살펴보니",
-          "link": "https://www.itdaily.kr/news/articleView.html?idxno=243947",
-          "press": "",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "'크리스마스 영화' 속 자동차 6, 알고 보면 더 재미있습니다",
-          "link": "https://www.esquirekorea.co.kr/article/1915528",
-          "press": "",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "‘나 홀로 집에’ 있어도 괜찮아…OTT가 있으니까",
-          "link": "https://www.sedaily.com/article/20130946?ref=naver",
-          "press": "",
-          "date": "2026-12-24"
-        }
-      ],
-      "rank": 9
-    },
-    {
-      "keyword": "단발",
-      "traffic": "1000+",
-      "blogTotal": 2922494,
-      "newsTotal": 302195,
-      "recentToday": 0,
-      "recentWeek": 100,
-      "topBlogs": [
-        {
-          "title": "40대 단발 레이어드컷, 얼굴형별로 어울리는 길이 고르는 법",
-          "link": "https://blog.naver.com/beauty_sui/224449107877",
-          "blogger": "수이언니 패션&뷰티",
-          "date": "2026-10-21"
-        },
-        {
-          "title": "보브단발 턱선 기장과 C컬 흑발 단발 공개한 배우 임윤아",
-          "link": "https://blog.naver.com/sudden4082/224477253046",
-          "blogger": "❤️뷰티 인플루언서 ❤️",
-          "date": "2026-11-14"
-        },
-        {
-          "title": "한소리 머리 금발 C컬 단발과 스모키메이크업 따라하기",
-          "link": "https://blog.naver.com/diayoon_/224520909719",
-          "blogger": "빛나의 시간은 로꾸꺼⭐️",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "숱 없는 단발, 커트만으로 풍성해 보이는 법",
-          "link": "https://blog.naver.com/shopnote_official/224512523437",
-          "blogger": "링크로직 CRM｜고객관리·콜백 자동화 서비스",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "단발레이어드컷 허쉬컷 비교, 빌드펌 아이유 스타일 중 차이 정리",
-          "link": "https://blog.naver.com/rndnsqkd/224507013993",
-          "blogger": "곰손도 뷰티캔두잇",
-          "date": "2026-12-18"
-        }
-      ],
-      "topNews": [
-        {
-          "title": "[로스트아크] 캐릭터 밸런스 패치 1월 6일에 합니다",
-          "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114305",
-          "press": "",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "이병탁 깜짝 성탄절 인사 로스트아크 2부, 레이드 입장 아이템 레벨 제...",
-          "link": "https://www.inven.co.kr/webzine/news/?news=324954",
-          "press": "",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "장신영, 민낯 같은 초근접 셀카에 '물광' 피부…여전히 청초한 근황 [MH...",
-          "link": "https://mhnse.com/news/articleView.html?idxno=1750407",
-          "press": "",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "배우 신민아, 연말 2억6천만원 '기부'…17년 나눔에 화상 환자 지원까지",
-          "link": "https://www.ngonews.kr/news/articleView.html?idxno=247090",
-          "press": "",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "KIST, 정년 연구자 전문성 중소기업에 이식 … 기술사업화 지원 강화",
-          "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94416",
+          "title": "시카고시, 사상 초유 셧다운 위기",
+          "link": "https://www.koreadaily.com/article/20261224131607635",
           "press": "",
           "date": "2026-12-24"
         }
