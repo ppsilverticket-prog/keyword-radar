@@ -1,74 +1,74 @@
 {
-  "updatedAt": "2026-12-27T02:42:41.096Z",
+  "updatedAt": "2026-12-27T09:48:26.285Z",
   "source": "live",
   "keywords": [
     {
-      "keyword": "보일러",
-      "traffic": "500+",
-      "blogTotal": 4243528,
-      "newsTotal": 357394,
+      "keyword": "역주행",
+      "traffic": "1000+",
+      "blogTotal": 385188,
+      "newsTotal": 261501,
       "recentToday": 100,
       "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "친환경 콘덴싱 보일러, 왜 호스가 필요할까?｜보일러전문가의 쉬운 ....",
-          "link": "https://blog.naver.com/exee6666/224494714611",
-          "blogger": "미소보일러",
-          "date": "2026-11-27"
+          "title": "고속도로 역주행 사고 3배 급증…진입 실수 왜 생길까?",
+          "link": "https://blog.naver.com/lakk789/224437598058",
+          "blogger": "알아두면 돈이 되고, 생활이 편해지는 정보!",
+          "date": "2026-10-11"
         },
         {
-          "title": "온도조절기교체, 보일러 분배기와 각방 난방 제어 장치 시공 사례",
-          "link": "https://blog.naver.com/dooreecare/224518920222",
-          "blogger": "보일러분배기교체 전문 두리홈케어",
-          "date": "2026-12-16"
+          "title": "영동고속도로 역주행 사고 위험천만한 상황",
+          "link": "https://blog.naver.com/influencer33/224500761806",
+          "blogger": "블루워터",
+          "date": "2026-12-02"
         },
         {
-          "title": "겨울철 자취방 보일러 외출모드 vs 끄기, 수도 동파 방지 관리법 총....",
-          "link": "https://blog.naver.com/rokrok835/224524244162",
-          "blogger": "스마트한 리빙 & 인테리어 탐구생활",
-          "date": "2026-12-21"
+          "title": "베스티 연애의 조건 가사 뜻 13년 만의 역주행 1위",
+          "link": "https://blog.naver.com/tastefood_in_korea/224527433506",
+          "blogger": "테이스티의 음악 맛집",
+          "date": "2026-12-23"
         },
         {
-          "title": "보일러 분배기 밸브 반만 열면 난방비 절약될까?",
-          "link": "https://blog.naver.com/nunu_zip/224481192143",
-          "blogger": "집누누의 살림공략",
-          "date": "2026-11-17"
+          "title": "6시 내고향 강혜연, 13년 만의 역주행 베스티 '연애의 조건' 총정리",
+          "link": "https://blog.naver.com/soko1274/224523985362",
+          "blogger": "행복한세상",
+          "date": "2026-12-20"
         },
         {
-          "title": "대구보일러설치 문의 전 체크사항 6가지 필독",
-          "link": "https://blog.naver.com/ewebelf/224519241103",
-          "blogger": "대구신용보일러온수기",
-          "date": "2026-12-16"
+          "title": "베스티 역주행 다음은 누구…추억의 걸그룹 다시 뜨는 이유",
+          "link": "https://blog.naver.com/todayfocus_/224524043813",
+          "blogger": "오늘의 시선 경제·주식·뉴스·스포츠·생활·연예",
+          "date": "2026-12-20"
         }
       ],
       "topNews": [
         {
-          "title": "삼성전자, 고효율 히트펌프 냉난방시스템 'EHS 올인원' 국내 출시",
-          "link": "https://www.nocutnews.co.kr/news/6627425?utm_source=naver&utm_medium=article&utm_campaign=20261227113049",
+          "title": "성탄절 연휴 사고로 얼룩… 폭설에 차량 고립도",
+          "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1061116",
           "press": "",
           "date": "2026-12-27"
         },
         {
-          "title": "삼성전자, 냉방·난방·온수를 하나로…고효율 ‘EHS 올인원’ 국내 출...",
-          "link": "https://www.sportsseoul.com/news/read/1658922?ref=naver",
+          "title": "[Opinion] 새해에 들으면 좋은 새해 노래 추천! [음악]",
+          "link": "https://www.artinsight.co.kr/news/view.php?no=83949",
           "press": "",
           "date": "2026-12-27"
         },
         {
-          "title": "삼성전자, 고효율 가정용 히트펌프 EHS 올인원 국내 출시",
-          "link": "https://www.livebiz.today/news/articleView.html?idxno=208081",
+          "title": "30cm 폭설 내리는데…어린 손녀 태우고 만취 역주행",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911383&plink=ORI&cooper=NAVER",
           "press": "",
           "date": "2026-12-27"
         },
         {
-          "title": "삼성전자, 고효율 히트펌프 냉난방시스템 'EHS 올인원' 국내 출시",
-          "link": "http://www.efnews.co.kr/news/articleView.html?idxno=135087",
+          "title": "폭설 내린 고창서 손녀 태우고 음주 역주행 사고",
+          "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749051&ref=A",
           "press": "",
           "date": "2026-12-27"
         },
         {
-          "title": "\"냉방·난방·온수 하나로 해결\"⋯삼성전자, 'EHS 올인원' 국내 출시",
-          "link": "http://www.inews24.com/view/9992226",
+          "title": "서울 구의동서 차량 4대 연쇄 추돌 사고…7명 부상",
+          "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/27/2026122790075.html",
           "press": "",
           "date": "2026-12-27"
         }
@@ -76,72 +76,72 @@
       "rank": 1
     },
     {
-      "keyword": "네이버클라우드",
-      "traffic": "200+",
-      "blogTotal": 415993,
-      "newsTotal": 163640,
+      "keyword": "제설",
+      "traffic": "1000+",
+      "blogTotal": 329764,
+      "newsTotal": 195263,
       "recentToday": 100,
       "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "네이버클라우드 해킹, 관리자 정보 유출 범위와 임시 인증키 재발급....",
-          "link": "https://blog.naver.com/teaching63/224531202975",
-          "blogger": "AI 쇼츠 실험실 · AI 자동화 실전기록",
+          "title": "[가보자4]삿포로의 겨울 도시 기술, 제설차부터 융설 시설까지 어떻....",
+          "link": "https://blog.naver.com/challenge671/224531227503",
+          "blogger": "알아두면 득이 되는 세상 이야기",
           "date": "2026-12-26"
         },
         {
-          "title": "네이버클라우드 침해사고, 내 네이버 계정도 영향? 확인된 사실 정....",
-          "link": "https://blog.naver.com/gulflover/224530683367",
-          "blogger": "로윤의 오늘의 꿀팁",
+          "title": "[Q&A] 겨울철 도로에서 제설차를 만난다면? 안전운전 요령 가이드",
+          "link": "https://blog.naver.com/carpience/224517075430",
+          "blogger": "CARPIENCE",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "제주 제설함 소형 250L·대형 400L｜염화칼슘·눈삽 납품 사례",
+          "link": "https://blog.naver.com/ljisos12/224530268659",
+          "blogger": "일등 위에 무등",
           "date": "2026-12-25"
         },
         {
-          "title": "네이버클라우드 임시 인증 키 비활성화, 확인할 5가지는?",
-          "link": "https://blog.naver.com/lifeinote365/224531212519",
-          "blogger": "라이프노트365",
-          "date": "2026-12-26"
+          "title": "내마모강적용사례☆제설장비☆",
+          "link": "https://blog.naver.com/markgao/224465612840",
+          "blogger": "(주)천양스틸-특수강 내마모강 전문기업",
+          "date": "2026-11-27"
         },
         {
-          "title": "네이버클라우드 해킹 마이박스 사진첩도 유출? 12월 피해 범위 정리",
-          "link": "https://blog.naver.com/jamon92/224531156469",
-          "blogger": "이슈잇슈",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "네이버클라우드 정보유출, 내 네이버 아이디도 털렸을까? 마이박스 ....",
-          "link": "https://blog.naver.com/jjho785/224530820307",
-          "blogger": "장구칠 정보수집개발소",
-          "date": "2026-12-25"
+          "title": "제설함 고르는 법 제설함 설치 위치와 규격 총정리",
+          "link": "https://blog.naver.com/saftmg/224516376049",
+          "blogger": "안전명가",
+          "date": "2026-12-15"
         }
       ],
       "topNews": [
         {
-          "title": "성탄절 전후 잇단 해킹 피해…공공·민간 가리지 않았다",
-          "link": "https://www.etnews.com/20261227000066",
+          "title": "인천 대설주의보에 비상근무…출근길 제설 총력",
+          "link": "https://www.fnnews.com/news/202612271843260873",
           "press": "",
           "date": "2026-12-27"
         },
         {
-          "title": "네이버클라우드 해킹 발생…관리자 정보 유출에 '긴급 보안조치'",
-          "link": "http://www.srtimes.kr/news/articleView.html?idxno=221385",
+          "title": "인천지역 대설주의보…인천시, 비상근무 제설작업 총력",
+          "link": "https://www.newspim.com/news/view/20261227000189",
           "press": "",
           "date": "2026-12-27"
         },
         {
-          "title": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각",
-          "link": "https://zdnet.co.kr/view/?no=20261226093239",
+          "title": "경기도, 대설 대비 재난안전대책본부 비상 1단계 격상…제설 대응 강화",
+          "link": "http://www.paxetv.com/news/articleView.html?idxno=290369",
           "press": "",
           "date": "2026-12-27"
         },
         {
-          "title": "에이전트·커머스로 맞붙는 네이버·카카오…청소년 SNS 규제도 탄력",
-          "link": "https://zdnet.co.kr/view/?no=20261224160524",
+          "title": "오산시, 대설 대비 비상근무 돌입…제설작업 총력 대응",
+          "link": "https://www.newsis.com/view/NISX20261227_0003924949",
           "press": "",
           "date": "2026-12-27"
         },
         {
-          "title": "[AI헬스케어] 美 '진료기록 AI' 업계 재편… K-음성AI 상황은",
-          "link": "https://www.edaily.co.kr/News/Read?newsId=01200486645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "title": "성남시, 제설인력 341명·장비 183대 투입…도로 결빙 대응",
+          "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508834",
           "press": "",
           "date": "2026-12-27"
         }
@@ -149,145 +149,145 @@
       "rank": 2
     },
     {
-      "keyword": "기안84",
-      "traffic": "1000+",
-      "blogTotal": 183310,
-      "newsTotal": 109284,
+      "keyword": "종이팩",
+      "traffic": "200+",
+      "blogTotal": 851274,
+      "newsTotal": 26960,
       "recentToday": 100,
       "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "기안84 가요제 일정·출연진·예매 정보, 유스피어 사랑타령 엔딩 무....",
-          "link": "https://blog.naver.com/coffee_sip90/224531917641",
-          "blogger": "라떼한잔",
-          "date": "2026-12-26"
+          "title": "우리 동네 종이팩 재활용 수거, 앞으로 이렇게 해보세요~",
+          "link": "https://blog.naver.com/almangmarket/224527171801",
+          "blogger": "알맹상점 / 알맹@망원시장",
+          "date": "2026-12-22"
         },
         {
-          "title": "기안84 위생논란, 두 달 사이 같은 답을 \"몇 번\"이나 했을까",
-          "link": "https://blog.naver.com/speedouk/224521314418",
-          "blogger": "감수광",
-          "date": "2026-12-18"
+          "title": "27년 아파트 종이팩 분리배출 의무화, 배출방법",
+          "link": "https://blog.naver.com/hongdk77/224532577459",
+          "blogger": "비즈니스 인사이트 노트",
+          "date": "2026-12-27"
         },
         {
-          "title": "기안84 프로필 학력 나이, 이름에 담긴 뜻과 46억 건물 재산은?",
-          "link": "https://blog.naver.com/arirangarira/224530549565",
-          "blogger": "리뷰랩",
+          "title": "아파트 종이팩 분리배출 시행, 2027년부터 달라지는 배출 방법 4가지",
+          "link": "https://blog.naver.com/money_note889/224532462482",
+          "blogger": "매일은 작은 인생",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "2027년 1월부터 아파트 우유팩 그냥 버리면 안 됩니다 종이팩 별도 분....",
+          "link": "https://blog.naver.com/softman_777/224530424040",
+          "blogger": "소프트맨의 블로그",
           "date": "2026-12-25"
         },
         {
-          "title": "기안84 미담 모음, \"뉴스 안 나오면 안 한다\"던 사람의 기부 기록",
-          "link": "https://blog.naver.com/gonetikos/224528384661",
-          "blogger": "몰라도 되는데 궁금한",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "기안84, “팬티 3일 입는다” 고백…김연경도 경악한 위생 습관",
-          "link": "https://blog.naver.com/its_news/224466497493",
-          "blogger": "시사코드",
-          "date": "2026-11-05"
+          "title": "아파트 종이팩 분리배출, 2027년 바뀐 3가지",
+          "link": "https://blog.naver.com/hurryup177/224532539833",
+          "blogger": "알아두면 돈도 시간도 남는 하루",
+          "date": "2026-12-27"
         }
       ],
       "topNews": [
         {
-          "title": "연애만 해서는 못 살아남는다?…2026년 '연프', 어디까지 왔나 [2026 방송...",
-          "link": "https://www.xportsnews.com/article/2231004",
+          "title": "다 마신 우유팩 어떻게 버리나…1월 1일부터 달라지는 것",
+          "link": "https://www.hankyung.com/article/2026122741671",
           "press": "",
           "date": "2026-12-27"
         },
         {
-          "title": "아이들 소연, '퇴사할게여'부터 icebluerabbit까지…'가요대전'서 솔로 퍼...",
-          "link": "https://www.ppss.kr/news/articleView.html?idxno=328744",
+          "title": "새해부터 공동주택 종이팩 분리 배출제 시행",
+          "link": "http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261227&SEQUENCE=0110",
           "press": "",
           "date": "2026-12-27"
         },
         {
-          "title": "SBS ‘비서진’, 블랙핑크 리사 샐러디컬 ‘한입샐러드’ 젤리 출연…“...",
-          "link": "https://www.sportsworldi.com/newsView/20261224509482",
+          "title": "포항시, 내년 1월 1일부터 공동주택 종이팩 분리배출 시행",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793707",
           "press": "",
           "date": "2026-12-27"
         },
         {
-          "title": "기안84, 산타클로스 철자 틀려…엉뚱한 오답에 폭소('나혼산')[셀럽캡처...",
-          "link": "http://www.celuvmedia.com/article.php?aid=1798322400533225010",
+          "title": "내년부터 종이팩 분리배출…공동주택 51%는 이미 시행하고 있어",
+          "link": "https://www.kbsm.net/news/view.php?idx=547615",
           "press": "",
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "title": "[AI신곡] 스키즈 현진·롱샷·유스피어·성시경까지…12월 넷째 주 신곡",
-          "link": "https://www.newspim.com/news/view/20261224000677",
+          "title": "우유팩 안 말려도 된다…1일부터 아파트 종이팩 따로 버린다",
+          "link": "https://www.tjb.co.kr/news05/bodo/view/id/107695",
           "press": "",
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         }
       ],
       "rank": 3
     },
     {
-      "keyword": "트와이스",
-      "traffic": "100+",
-      "blogTotal": 432750,
-      "newsTotal": 550202,
+      "keyword": "독재",
+      "traffic": "5000+",
+      "blogTotal": 1227913,
+      "newsTotal": 677011,
       "recentToday": 100,
       "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "트와이스 영화, 런던 무대 너머 리허설·새 인터뷰까지",
-          "link": "https://blog.naver.com/yojeumcheck/224525798525",
-          "blogger": "요즘체크의 요즘 노트",
-          "date": "2026-12-22"
+          "title": "독재자는 더 이상 피를 흘리지 않는다: 현대 독재 정권이 당신의 마....",
+          "link": "https://blog.naver.com/econlife-globe/224530442126",
+          "blogger": "Econ Blog_K",
+          "date": "2026-12-25"
         },
         {
-          "title": "트와이스 영화 디스 이즈 포 유 개봉일 2월 10일… 런던 O2 아레나 콘....",
-          "link": "https://blog.naver.com/mobilefun_official/224525429163",
-          "blogger": "《라온 시네마 스튜디오》",
-          "date": "2026-12-21"
+          "title": "히틀러의 의회 독재",
+          "link": "https://blog.naver.com/cccandyy/224524264557",
+          "blogger": "깜디의 세상 이야기",
+          "date": "2026-12-20"
         },
         {
-          "title": "트와이스 JYP 재계약 멤버 누구?정연·채영·지효 계약 종료,9명 완전....",
-          "link": "https://blog.naver.com/tjsdk5885/224502568176",
-          "blogger": "이슈만모아",
-          "date": "2026-12-03"
+          "title": "사회적 독재와 3가지 이데올로기",
+          "link": "https://blog.naver.com/star1004_80/224530185760",
+          "blogger": "나공",
+          "date": "2026-12-25"
         },
         {
-          "title": "트와이스 영화 2월 10일 개봉, 예매 언제?｜디스 이즈 포 유·IMAX",
-          "link": "https://blog.naver.com/momentpick_-/224527381579",
-          "blogger": "포인트씬 | POINT SCENE",
+          "title": "가난을 없앤 자가 진정한 민주주의자다: 독재의 싹을 자른 박정희의....",
+          "link": "https://blog.naver.com/mhosq/224531248092",
+          "blogger": "M수필 - 성경의 황당한 메시지 72개",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "히틀러는 어떻게 독일 민주주의를 무너뜨리고, 독재의 길로 갔을까?....",
+          "link": "https://blog.naver.com/hbchung67/224528538301",
+          "blogger": "조르바의 세상",
           "date": "2026-12-23"
-        },
-        {
-          "title": "트와이스: 디스 이즈 포 유, 44개 도시 81회 월드투어의 기록 (2027년 2....",
-          "link": "https://blog.naver.com/caesar2810/224522079316",
-          "blogger": "다다익선의 무비로그",
-          "date": "2026-12-18"
         }
       ],
       "topNews": [
         {
-          "title": "김영희, 데뷔 16년 만에 'KBS 연예대상' 첫 대상",
-          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793565",
+          "title": "李 “변화에는 반발 따르기 마련, 국민께 드린 약속 지켜야”",
+          "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1558429",
           "press": "",
           "date": "2026-12-27"
         },
         {
-          "title": "'46세 최고령 산모' 한다감, 출산 3개월 만에 여배우 미모 복귀…\"이런 ...",
-          "link": "https://www.tenasia.co.kr/article/2026122633284",
+          "title": "홍준표 장동혁 한동훈 곽상언 김민석 27일 대법원장 탄핵 발언… 청년 ...",
+          "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088662",
           "press": "",
           "date": "2026-12-27"
         },
         {
-          "title": "박진영 “환갑 때 최고 퍼포먼스 목표…5년간 전성기 드리겠다”",
-          "link": "https://www.sportsworldi.com/newsView/20261227503998",
+          "title": "열차로 상경, 깁스한 채 행진…“법은 다 몰라도 반칙은 안다” 강추위...",
+          "link": "https://biz.heraldcorp.com/article/10980979?ref=naver",
           "press": "",
           "date": "2026-12-27"
         },
         {
-          "title": "박진영, 연말 콘서트 성료…강추위 물리친 뜨거운 시간",
-          "link": "https://enter.etoday.co.kr/news/view/307229",
+          "title": "영하 11도 뚫고 이어진 행진…장동혁 \"이제 어른들이 나설 차례\"",
+          "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010639",
           "press": "",
           "date": "2026-12-27"
         },
         {
-          "title": "[종합] '말자 할매' 통했다…김영희, 18년 만에 첫 KBS 연예대상",
-          "link": "https://www.ajunews.com/view/20261227110209369",
+          "title": "장동혁 \"헌법수호 의무는 어른들에게\"...도보투쟁 4일 차",
+          "link": "https://www.ytn.co.kr/_ln/0101_202612271810295431",
           "press": "",
           "date": "2026-12-27"
         }
@@ -295,441 +295,380 @@
       "rank": 4
     },
     {
-      "keyword": "배윤정",
+      "keyword": "이대호",
       "traffic": "200+",
-      "blogTotal": 15760,
-      "newsTotal": 24423,
-      "recentToday": 70,
+      "blogTotal": 161468,
+      "newsTotal": 248070,
+      "recentToday": 100,
       "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "시험관 포기, 안무가 배윤정은 누구? (프로필)",
-          "link": "https://blog.naver.com/rozz0697/224436248409",
-          "blogger": "뉴투데이",
-          "date": "2026-10-09"
+          "title": "이대호 프로필 총정리, 등번호 10번과 영구결번 사연부터 7관왕까지",
+          "link": "https://blog.naver.com/qubit992/224484340495",
+          "blogger": "제임스 생활경제 연구소",
+          "date": "2026-11-20"
         },
         {
-          "title": "46세에 거상수술…3주 만에 확 달라진 배윤정",
-          "link": "https://blog.naver.com/bellesuga/224481106951",
-          "blogger": "스타 비하인드 로그",
-          "date": "2026-11-17"
+          "title": "44세 이대호의 총알 타구, 은퇴 뒤에도 현역 감각이 남은 이유",
+          "link": "https://blog.naver.com/susu8522/224492303075",
+          "blogger": "루나의 스포츠픽",
+          "date": "2026-11-26"
         },
         {
-          "title": "배윤정, 13kg 감량에 안면거상까지…10년 만에 만난 가인도 깜짝",
-          "link": "https://blog.naver.com/cmingpsn/224531215764",
-          "blogger": "쏘핫",
-          "date": "2026-12-26"
+          "title": "[롯데 자이언츠] 이대호가 2012년 부산에 남았다면, 통산 홈런은 몇 ....",
+          "link": "https://blog.naver.com/madebaseball/224487551309",
+          "blogger": "마데베이스볼",
+          "date": "2026-11-23"
         },
         {
-          "title": "46세 배윤정 안면거상 수술후 확 달라진 분위기",
-          "link": "https://blog.naver.com/kks9357/224532145301",
-          "blogger": "뉴스쟁이",
-          "date": "2026-12-27"
+          "title": "“20kg 감량” 이대호, 비만약 도움 받긴 했는데...",
+          "link": "https://blog.naver.com/css918/224520854406",
+          "blogger": "하루온",
+          "date": "2026-12-18"
         },
         {
-          "title": "46세 배윤정, 안면거상·목거상 3주 차 공개…투턱과 목주름 얼마나 ....",
-          "link": "https://blog.naver.com/issuedrop/224481749774",
-          "blogger": "이슈드롭",
-          "date": "2026-11-18"
+          "title": "이대호 키 나이 프로필 (데뷔,7관왕,아나운서와이프,기록,등번호)",
+          "link": "https://blog.naver.com/jllifeblog/224405009636",
+          "blogger": "엔터 전문 블로그",
+          "date": "2026-09-10"
         }
       ],
       "topNews": [
         {
-          "title": "'46세' 배윤정, 안면거상 후 20대 미모 됐는데…가인 \"이빨 빠진 호랑이...",
-          "link": "https://www.tenasia.co.kr/article/2026122632594",
+          "title": "류현진, 이대호 폭로 \"연봉 협상 때 연락 안 된 선수\" ('런닝맨')",
+          "link": "https://www.tvreport.co.kr/broadcast/article/1101567/",
           "press": "",
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "title": "‘안면거상’ 46세 배윤정, 얼굴은 20대라는데 무릎은 어쩌나…17년 전 ...",
-          "link": "https://www.mk.co.kr/article/12243225",
+          "title": "'런닝맨' 하하, 타격 테스트 연속 헛스윙…재도전 끝 몸싸움까지",
+          "link": "https://www.slist.kr/news/articleView.html?idxno=792903",
           "press": "",
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "title": "배윤정 안면거상 후 모습에 가인X제아 \"예뻐졌다...20대 같아\" 감탄 [RE:...",
-          "link": "https://www.tvreport.co.kr/breaking/article/1101404/",
+          "title": "이대호, 연봉 협상 도중 연락두절..\"연락될 만큼은 줘야지\"[런닝맨]",
+          "link": "https://www.starnewskorea.com/broadcast-show/2026/12/27/2026122718010170499",
           "press": "",
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "title": "브아걸, 17년 만의 아브라카다브라 무대",
-          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309905",
+          "title": "\"연봉 협상 싫어서 은퇴했는데\"…이대호, 유재석 설득에도 반격 (런닝맨...",
+          "link": "http://www.tvdaily.co.kr/read.php3?aid=17983636801815072002",
           "press": "",
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "title": "가인, 복귀하더니 더 과감해졌다…스모키 화장→망사 스타킹까지 '파격...",
-          "link": "https://www.tenasia.co.kr/article/2026122629784",
+          "title": "류현진, 이대호 과거 연봉 협상 폭로 \"연락 안 되는 사람 중 한 명\"('런닝...",
+          "link": "http://www.celuvmedia.com/article.php?aid=1798363582533332010",
           "press": "",
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         }
       ],
       "rank": 5
     },
     {
-      "keyword": "로버트 다우니 주니어",
-      "traffic": "100+",
-      "blogTotal": 93313,
-      "newsTotal": 33901,
-      "recentToday": 55,
+      "keyword": "윤태화",
+      "traffic": "500+",
+      "blogTotal": 17321,
+      "newsTotal": 13298,
+      "recentToday": 77,
       "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "로버트 다우니 주니어, 어벤져스 총출동! 43만 달러 닥터 둠 시계까....",
-          "link": "https://blog.naver.com/bbbii_u/224518749153",
-          "blogger": "평온한 village",
+          "title": "윤태화 프로필 나이 | 남편 김영석 이혼 가족 근황 불후의 명곡",
+          "link": "https://blog.naver.com/alllck/224505178296",
+          "blogger": "오늘예능",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "윤태화 프로필 가수 고향 학력 나이 아버지 어머니 결혼 남편 자녀",
+          "link": "https://blog.naver.com/issutoday/224478978818",
+          "blogger": "행복하자",
+          "date": "2026-11-16"
+        },
+        {
+          "title": "윤태화, 결혼 1년 만에 이혼 후 근황…‘아침마당’ 싱글 특집서 당....",
+          "link": "https://blog.naver.com/heeheemam0708/224518775466",
+          "blogger": "시니야의 연예수다방",
           "date": "2026-12-16"
         },
         {
-          "title": "로버트 다우니 주니어, 인종차별 논란 속 할리우드 명예의 거리 입....",
-          "link": "https://blog.naver.com/popcinegirl/224520230465",
-          "blogger": "팝씨네걸",
-          "date": "2026-12-17"
+          "title": "윤태화 프로필 가수 나이 고향 가족 남편 이혼 자녀",
+          "link": "https://blog.naver.com/toygrim/224496751234",
+          "blogger": "정보",
+          "date": "2026-11-29"
         },
         {
-          "title": "로버트 다우니 주니어(Robert Downey Jr.), 바닥에서 스스로 걸어 나와 세....",
-          "link": "https://blog.naver.com/chiefcam/224457204403",
-          "blogger": "Insight Felix / 여행과 영화, 사람과 세상",
-          "date": "2026-10-29"
-        },
-        {
-          "title": "“벌써 61세라고?” 닥터 둠으로 돌아온 로다주, 출연료 8,000만 달러 ....",
-          "link": "https://blog.naver.com/blue_sea711/224520160730",
-          "blogger": "海바다SEA",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "로버트 다우니 주니어 33세 아들과 투샷, 할리우드 명예의 거리서 전....",
-          "link": "https://blog.naver.com/lek7654321/224519147096",
-          "blogger": "모든게 여행이다",
-          "date": "2026-12-16"
+          "title": "윤태화 프로필 가수 고향 어머니 남편 자녀",
+          "link": "https://blog.naver.com/banktong/224516570208",
+          "blogger": "정방의예인",
+          "date": "2026-12-15"
         }
       ],
       "topNews": [
         {
-          "title": "‘어벤져스: 둠스데이’ 11일째 박스오피스 정상…500만 관객 돌파 눈앞",
-          "link": "https://www.kukinews.com/article/view/kuk202612270007?mtm_campaign=naver",
+          "title": "'전국노래자랑' 김용임 윤태화 연말 결선 장식",
+          "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97511",
           "press": "",
           "date": "2026-12-27"
         },
         {
-          "title": "'어벤져스5' 11일 연속 1위…450만 돌파도 눈앞 [Nbox]",
-          "link": "https://www.news1.kr/entertain/movie/6399245",
+          "title": "한우 102마리에 장어 3000마리까지… 세 자매의 놀라운 농장 규모 \"딸들...",
+          "link": "https://mhnse.com/news/articleView.html?idxno=1754046",
           "press": "",
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "title": "'어벤져스: 둠스데이' 관객 54% 감소…'듄: 파트 3' 흥행 격차 좁혔다",
-          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16310907",
+          "title": "윤태화, KBS 전국노래자랑 결선서 김용임과 듀엣…댄스 도전까지 빛났다",
+          "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098974",
           "press": "",
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "title": "‘어벤져스: 둠스데이’ 벌써 436만…500만 고지 눈앞",
-          "link": "https://sports.donga.com/ent/article/all/20261227/135269627/1",
+          "title": "남희석, 연말결선도 빈틈없는 진행…참가자·가수 모두 찰떡 호흡('전국...",
+          "link": "http://www.celuvmedia.com/article.php?aid=1798343056533326007",
           "press": "",
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "title": "'어벤져스: 둠스데이' 400만명...'듄: 파트 3' 100만 돌파",
-          "link": "https://www.kbsm.net/news/view.php?idx=547527",
+          "title": "'전국노래자랑' 2026 연말결선, 영탁·이찬원·박서진·진성 뜬다",
+          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793572",
           "press": "",
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         }
       ],
       "rank": 6
     },
     {
-      "keyword": "박정우",
-      "traffic": "5000+",
-      "blogTotal": 57087,
-      "newsTotal": 65685,
-      "recentToday": 36,
+      "keyword": "엠마왓슨",
+      "traffic": "100+",
+      "blogTotal": 65627,
+      "newsTotal": 12064,
+      "recentToday": 75,
       "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "\"감독님께서 단단히 잘못 보셨다\" 기아 박정우의 중견수 도전",
-          "link": "https://blog.naver.com/spot-right/224531850049",
-          "blogger": "스포트라이트",
+          "title": "엠마 왓슨 근황, 할리우드 떠나 옥스퍼드 석사 졸업한 이유는? 학력....",
+          "link": "https://blog.naver.com/sweetzer/224531884976",
+          "blogger": "삶의디테일",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "\"꽈당\" 넘어진 엠마 왓슨, 억만장자 남친과의 근황은?",
+          "link": "https://blog.naver.com/goldenlakefs/224476646258",
+          "blogger": "Terra Tea.",
+          "date": "2026-11-14"
+        },
+        {
+          "title": "엠마 왓슨, 옥스퍼드 석사 취득…헤르미온느에서 작가로",
+          "link": "https://blog.naver.com/aitrearc/224531620648",
+          "blogger": "방송연예 중계차",
           "date": "2026-12-26"
         },
         {
-          "title": "박정우 필모그래피, 연플리 강윤에서 날아올라라 나비 박무열까지",
-          "link": "https://blog.naver.com/song2364/224441345944",
-          "blogger": "스마트 생활경제 인사이트",
-          "date": "2026-10-14"
+          "title": "\"엠마 왓슨이 강조한..\" 연애하지 않아도 혼자서 충분히 행복한 사람....",
+          "link": "https://blog.naver.com/log_hada/224456014322",
+          "blogger": "마음한편",
+          "date": "2026-11-01"
         },
         {
-          "title": "KIA 박정우 110경기 뛰고도 감독에게 '100경기'를 요구한 이유",
-          "link": "https://blog.naver.com/blog-god/224531576277",
-          "blogger": "경기 너머의 기록과 시선",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "백업이라던 감독에게 100경기를 요구한 KIA 박정우, 김호령 빠진 중견....",
-          "link": "https://blog.naver.com/baseball_24h/224531275265",
-          "blogger": "밤샘 메이저, 낮엔 크보",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "은퇴까지 고민했던 KIA 박정우.. 2027년에는 주전 중견수 가능할까?",
-          "link": "https://blog.naver.com/seizetmoment/224526978333",
-          "blogger": "야구하는 아빠가 들려주는 스포츠 이야기",
-          "date": "2026-12-22"
+          "title": "엠마 왓슨 옥스퍼드 석사 취득 근황, 1년 쓴 일기가 1인극이 됐다",
+          "link": "https://blog.naver.com/susu___su/224532718057",
+          "blogger": "수수의 연예 스포츠 노트",
+          "date": "2026-12-27"
         }
       ],
       "topNews": [
         {
-          "title": "\"보여드리겠다\" 199일 첫 1군 완주, 백업청산 공언...호령존 없는 KIA 새...",
-          "link": "http://www.osen.co.kr/article/G1112928541",
+          "title": "J.K. 롤링, HBO판 ‘해리포터’ 극찬하고 영화는 저격 “이번엔 제대로...",
+          "link": "http://www.osen.co.kr/article/G1112928736",
           "press": "",
           "date": "2026-12-27"
         },
         {
-          "title": "주연급 20명 줄줄이 출연… 초대형 캐스팅에 입이 떡 벌어지는 한국 드...",
-          "link": "https://www.wikitree.co.kr/articles/1185391",
+          "title": "엠마 왓슨 옥스퍼드 석사 취득",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311034",
           "press": "",
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "title": "‘사랑이 온다’ 윤하빈, “무진 아빠” 부르자 하석진 결국 울었다…친...",
-          "link": "https://www.wikitree.co.kr/articles/1186613",
+          "title": "“배은망덕” 엠마 왓슨, J.K. 롤링은 영화 돌려 까기?…15년만 ‘해리 ...",
+          "link": "https://www.heraldmuse.com/article/10980906?ref=naver",
           "press": "",
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "title": "‘사랑이 온다’ 안희연 子, 친부 대신 하석진 택했다…“무진 아빠” ...",
-          "link": "https://sports.khan.co.kr/article/202612262127003?pt=nv",
+          "title": "\"연기 안 하고 뭐 했나보니…\" 엠마 왓슨 석사 학위 취득",
+          "link": "https://www.sportschosun.com/entertainment/2026-12-27/202612270100154250011610",
           "press": "",
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "title": "하니(안희연) 아들, 친부 대신 하석진을 아빠로 선택... 하석진 끝내 오...",
-          "link": "https://mhnse.com/news/articleView.html?idxno=1753420",
+          "title": "\"엠마 왓슨·래드클리프 지우기?\"…안티 트랜스젠더 J.K. 롤링 “새 ‘해...",
+          "link": "https://www.mydaily.co.kr/page/view/2026122711432306770",
           "press": "",
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         }
       ],
       "rank": 7
     },
     {
-      "keyword": "김어준",
-      "traffic": "500+",
-      "blogTotal": 149992,
-      "newsTotal": 138836,
-      "recentToday": 30,
+      "keyword": "창원 lg 대 고양 소노",
+      "traffic": "1000+",
+      "blogTotal": 11600,
+      "newsTotal": 1212,
+      "recentToday": 47,
       "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "김어준 프로필, 나이·고향·학력·가족·방송 경력·딴지그룹 매출 ....",
-          "link": "https://blog.naver.com/wiki-plus/224517069079",
-          "blogger": "위키플러스",
-          "date": "2026-12-15"
+          "title": "노무라 증권의 반도체 경고장과 엠마 왓슨의 석사 취득 소식 (2026-12-....",
+          "link": "https://blog.naver.com/travelcash/224532738560",
+          "blogger": "TravelCash의 관심사",
+          "date": "2026-12-27"
         },
         {
-          "title": "김어준 누구? 이순채·대학생 발언 논란과 그의 정치적 영향력",
-          "link": "https://blog.naver.com/gudn4338/224529786510",
-          "blogger": "친절한 브로",
-          "date": "2026-12-24"
+          "title": "[농구,배구_KBL,WKBL,KOVO남,여_06경기_2026-12-27]0346서울SK:울산모비,한국....",
+          "link": "https://blog.naver.com/a10xxxx7334/224532210082",
+          "blogger": "프로토 데이터랩",
+          "date": "2026-12-27"
         },
         {
-          "title": "김어준 프로필｜나이·학력·딴지일보·뉴스공장·정치적 영향력 총....",
-          "link": "https://blog.naver.com/botong333/224432308494",
-          "blogger": "인물 Pick",
-          "date": "2026-10-10"
+          "title": "[26.12.27 KBL 창원LG 세이커스 vs 고양소노 스카이거너스] 소노가 코너....",
+          "link": "https://blog.naver.com/sportvayu/224531218197",
+          "blogger": "바요의 스포츠 데이터룸",
+          "date": "2026-12-26"
         },
         {
-          "title": "하다 하다 “이순채 토스트 알바생”을 비판하면서 자기는 145억 땅 ....",
-          "link": "https://blog.naver.com/wsk0102d/224517185809",
-          "blogger": "로틀 ROTL(REPUBLIC OUTSIDE THE LINES)",
-          "date": "2026-12-15"
+          "title": "“기둥 빠진 두 팀의 반반 승부, 홈 LG가 반 발 앞선다” 12월 27일 창....",
+          "link": "https://blog.naver.com/footballdosa86/224532183380",
+          "blogger": "축구도사의 스포츠 분석 및 둘러보기",
+          "date": "2026-12-27"
         },
         {
-          "title": "\"저 정도도 못 하는 알바가 있나\" 김어준, 과거와 현재 살펴보니",
-          "link": "https://blog.naver.com/chapter2204/224516995968",
-          "blogger": "도영의 실전노트",
-          "date": "2026-12-15"
+          "title": "고양 소노 대 창원 LG, 유기상 24점 뒤 종료 3초 전 갈린 한 방 (10/26)",
+          "link": "https://worldstories.tistory.com/2067",
+          "blogger": "세상사는이야기",
+          "date": "2026-10-26"
         }
       ],
       "topNews": [
         {
-          "title": "대학가 집단행동에 조선 논설실장 \"1987년 6월 항쟁 연상… 분노 드러내...",
-          "link": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339376",
+          "title": "[현장분석] 마레이없는 LG, 소노는 천적 DNA도 있었다! 이정현+오브라이...",
+          "link": "https://www.sportschosun.com/basketball/2026-12-27/202612270100157030011791",
           "press": "",
           "date": "2026-12-27"
         },
         {
-          "title": "\"아직도 훈계?\" 4050 민주당 지지층, 논리 고립 속 급속 몰락",
-          "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=411766",
-          "press": "",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "“오늘 점심은 토스트?”…알바생 덕에 이삭토스트 매출 72% 뛰며 역주행",
-          "link": "https://www.mk.co.kr/article/12243458",
-          "press": "",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "'여의도 풍향계' 與이언주 \"괴리 못 좁히면 낡은 세력 도태\"",
-          "link": "https://www.pennmike.com/news/articleView.html?idxno=135359",
+          "title": "[프로농구] \"연승은 있어도 연패는 없다\" 한국가스공사, 홈에서 2연승 도...",
+          "link": "https://www.hidomin.com/news/articleView.html?idxno=735423",
           "press": "",
           "date": "2026-12-26"
         },
         {
-          "title": "총궐기 이후 더 커지는 '조희대 탄핵 규탄'…중고생·진보 학계로 확산",
-          "link": "https://www.thepublic.kr/news/articleView.html?idxno=333271",
+          "title": "이정현에게 지고 눈물, 이현중 영상 보며 공부... 무서운 신인 이주영 '...",
+          "link": "https://www.starnewskorea.com/sports/2026/12/26/2026122608383168245",
           "press": "",
           "date": "2026-12-26"
+        },
+        {
+          "title": "신인 시절 37점 넣었던 김준일, 이제는 이주영 든든한 지원군",
+          "link": "https://m.sports.naver.com/basketball/article/065/0000306848",
+          "press": "",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "서울 삼성, '워니 최다 트리플더블' SK에 1점 차 신승… 3연승으로 공동...",
+          "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437149",
+          "press": "",
+          "date": "2026-12-25"
         }
       ],
       "rank": 8
     },
     {
-      "keyword": "폭음",
-      "traffic": "100+",
-      "blogTotal": 143857,
-      "newsTotal": 29620,
-      "recentToday": 25,
+      "keyword": "노무라 증권",
+      "traffic": "200+",
+      "blogTotal": 43635,
+      "newsTotal": 44705,
+      "recentToday": 33,
       "recentWeek": 100,
       "topBlogs": [
         {
-          "title": "새 쫓는 기계 가디언2 에코, 농업용 가스 폭음기 작동 원리와 사용 ....",
-          "link": "https://blog.naver.com/lifetel89/224529702167",
-          "blogger": "한진농기계 상사 · 다팜다",
-          "date": "2026-12-25"
-        },
-        {
-          "title": "폭음 반주 차이 둘 중 무엇이 문제인지 정리",
-          "link": "https://blog.naver.com/emma_wellness/224532267202",
-          "blogger": "리바디50 by Emma | 찾아가는 토탈 바디 케어",
+          "title": "노무라 증권의 반도체 경고장과 엠마 왓슨의 석사 취득 소식 (2026-12-....",
+          "link": "https://blog.naver.com/travelcash/224532738560",
+          "blogger": "TravelCash의 관심사",
           "date": "2026-12-27"
         },
         {
-          "title": "폭음 기준 몇 잔일까, 소주 1병은 6.7잔입니다",
-          "link": "https://blog.naver.com/pickdism/224522802356",
-          "blogger": "픽디즘",
-          "date": "2026-12-19"
+          "title": "[노무라1]노무라증권은 어떤 회사일까? 일본에서 시작된 100년 역사....",
+          "link": "https://blog.naver.com/happylife24-365/224469558118",
+          "blogger": "365지식탐구소",
+          "date": "2026-11-08"
         },
         {
-          "title": "남성 7잔·여성 5잔, “이 정도면 폭음”이라고 합니다",
-          "link": "https://blog.naver.com/motionin/224439166035",
-          "blogger": "살림부부 Life",
-          "date": "2026-10-14"
+          "title": "일본 증권사 1위 노무라, 일본 금융의 큰손인 이유",
+          "link": "https://blog.naver.com/ghee2014/224468168160",
+          "blogger": "똑똑!",
+          "date": "2026-11-07"
         },
         {
-          "title": "매일 소주 한 잔은 괜찮을까? 반주와 폭음이 간 건강에 미치는 영향",
-          "link": "https://blog.naver.com/medinote78/224532194321",
-          "blogger": "메디노트",
-          "date": "2026-12-27"
+          "title": "\"코스피 무너졌는데..\" 1만피 간다? 노무라증권의 파격 전망",
+          "link": "https://blog.naver.com/so_happyz/224468099201",
+          "blogger": "캐시웨이브",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "노무라 증권은 무엇으로 돈을 벌까? 리포트보다 먼저 볼 4개 사업",
+          "link": "https://blog.naver.com/26_moneynote/224468484358",
+          "blogger": "경제한입",
+          "date": "2026-11-07"
         }
       ],
       "topNews": [
         {
-          "title": "“술은 어른에게 배워야”…자녀에 ‘이렇게’ 음주 가르치면 오히려 ‘...",
-          "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/24/20261224500280?wlog_tag3=naver",
+          "title": "[2027 신년기획] 日, 밸류업 모범국가로 꼽히지만 현지에선 \"야구로 치면...",
+          "link": "https://www.mk.co.kr/article/12243689",
           "press": "",
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "title": "“매일 반주 한 잔 vs 주말에 몰아서 폭음”…의사가 특히 말리는 음주...",
-          "link": "https://www.sedaily.com/article/20131186?ref=naver",
+          "title": "노무라, 2027년 맞춤형 AI 반도체 시장 두 배 성장 전망…브로드컴 사업...",
+          "link": "https://www.jemin.com/news/articleView.html?idxno=855493",
           "press": "",
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "title": "술, 자주 조금? 가끔 많이?…둘 다 나쁜데 굳이 고르자면",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910568&plink=ORI&cooper=NAVER",
+          "title": "[단독] ‘긍정왕’ 노무라의 변심?…“새해 반도체 랠리는 어렵다”",
+          "link": "https://www.mk.co.kr/article/12243534",
           "press": "",
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "title": "수지, '남친과 이별 후 엽떡'이 아니라 원래 자주 먹어…\"술도 마찬가지...",
-          "link": "https://www.xportsnews.com/article/2232465",
+          "title": "[금리·물가 예측] 스위스 9월 금리 동결 확률 55%…하루 새 14%p 하락",
+          "link": "http://coinreaders.com/281438",
           "press": "",
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "title": "‘매일 소량 마셔도 간에 부담…안전한 음주 없어’ 전문가 경고",
-          "link": "https://www.segye.com/newsView/20261226501919?OutUrl=naver",
+          "title": "전략은 지주로, 경영은 현장으로…신동빈의 인사 포석",
+          "link": "https://www.mediapen.com/news/view/1147280",
           "press": "",
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         }
       ],
       "rank": 9
     },
     {
-      "keyword": "하계 올림픽 탁구 혼합 복식",
-      "traffic": "500+",
-      "blogTotal": 6811,
-      "newsTotal": 723,
-      "recentToday": 11,
-      "recentWeek": 47,
-      "topBlogs": [
-        {
-          "title": "작은 공 하나에 손에 땀이! 회전을 알면 더 재밌는 올림픽 탁구",
-          "link": "https://blog.naver.com/9room911/224486635602",
-          "blogger": "소스",
-          "date": "2026-11-22"
-        },
-        {
-          "title": "2026.10.10. 탁구 임종훈-신유빈 월드테이블테니스(WTT) 중국 스매시 혼....",
-          "link": "https://blog.naver.com/whskagp121/224436910588",
-          "blogger": "조자룡의 시와 음악과 독서와 등산",
-          "date": "2026-10-10"
-        },
-        {
-          "title": "Summer Olympics 하계 올림픽 종목, 여름 스포츠 종류 영단어 - 무료 이미....",
-          "link": "https://blog.naver.com/pointe05/224148249887",
-          "blogger": "포인트영어 공식블로그 필리핀원어민 1:1 화상영어",
-          "date": "2026-01-27"
-        },
-        {
-          "title": "신유빈·임종훈 이후에도 강해지는 한국 탁구…2027년 태극마크의 새....",
-          "link": "https://blog.naver.com/rodasports/224531451174",
-          "blogger": "로다스 매거진|RODAS MAGAZINE",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "2026 다카르 청소년올림픽｜수영 김승원 은메달 2개·탁구 이승수 동....",
-          "link": "https://blog.naver.com/unseal73/224467544103",
-          "blogger": "EduPlay님의 블로그",
-          "date": "2026-11-06"
-        }
-      ],
-      "topNews": [
-        {
-          "title": "이승수, 다카르 청소년올림픽 탁구 남자 단식 동메달 획득",
-          "link": "https://www.joongangenews.com/news/articleView.html?idxno=561967",
-          "press": "",
-          "date": "2026-11-06"
-        },
-        {
-          "title": "‘탁구 신동’ 이승수, 다카르 청소년올림픽 男단식 동메달…한국 16년...",
-          "link": "https://sports.khan.co.kr/article/202611061627003?pt=nv",
-          "press": "",
-          "date": "2026-11-06"
-        },
-        {
-          "title": "탁구 이승수, 다카르 청소년올림픽에서 동메달...韓, 16년 만에 메달 획...",
-          "link": "https://www.chosun.com/sports/sports_general/2026/11/06/5W4JR4HCLFCDHELSVMNWLP7J3Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-          "press": "",
-          "date": "2026-11-06"
-        },
-        {
-          "title": "'한국 탁구 기대주' 이승수, 다카르 청소년올림픽 동메달…16년 만의 메...",
-          "link": "https://www.newspim.com/news/view/20261106000889",
-          "press": "",
-          "date": "2026-11-06"
-        },
-        {
-          "title": "'韓 탁구 기대주' 이승수, 청소년올림픽 銅 낭보...남자단식 16년 만의 ...",
-          "link": "http://www.osen.co.kr/article/G1112905199",
-          "press": "",
-          "date": "2026-11-06"
-        }
-      ],
+      "keyword": "완주군",
+      "traffic": "100+",
+      "blogTotal": 0,
+      "newsTotal": 0,
+      "recentToday": 0,
+      "recentWeek": 0,
+      "topBlogs": [],
+      "topNews": [],
+      "error": "HTTP 429 https://openapi.naver.com/v1/search/news.json?query=%EC%99%84%EC%A3%BC%EA%B5%B0&display=5&sort=date",
       "rank": 10
     }
   ]
